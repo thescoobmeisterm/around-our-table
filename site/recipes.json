@@ -53,6 +53,10 @@
   },
   {
     "id": "matts-cranberry-bbq-meatballs",
+    "image": "assets/recipes/matts-cranberry-bbq-meatballs.webp",
+    "imageType": "photo",
+    "imageTreatment": "AI filter",
+    "imageAlt": "Cranberry BBQ meatballs in a glossy dark red glaze inside an Instant Pot, with a serving spoon; family photo with AI filter.",
     "title": "Matt’s Cranberry BBQ Meatballs",
     "contributor": "Matt",
     "category": "Other",
