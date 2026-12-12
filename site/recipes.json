@@ -1,1 +1,54 @@
-[]
+[
+  {
+    "title": "Matt’s Creamy White Chicken Chili with Lima Beans and Artichoke Hearts",
+    "contributor": "Matt",
+    "category": "Main dishes",
+    "ingredients": [
+      "2 trays chicken breast tenderloins (about 2.5–3 lb)",
+      "3 cans great northern beans, drained and rinsed",
+      "2 cans lima beans, drained",
+      "2 cans quartered artichoke hearts, drained",
+      "4 cups chicken broth (one 32 oz carton)",
+      "2 cans diced green chiles",
+      "1 onion, diced",
+      "1 tsp garlic powder (in place of 3–4 cloves)",
+      "2 tsp cumin",
+      "1½ tsp oregano",
+      "1 tsp chili powder",
+      "Salt and pepper to taste (½ tsp cayenne optional, for heat)",
+      "8 oz cream cheese, cubed",
+      "1 cup shredded Monterey Jack, plus more for topping",
+      "Juice of 1 lime",
+      "Chopped fresh cilantro"
+    ],
+    "servingSuggestions": "tortilla chips, sour cream, extra cheese, lime wedges, more cilantro",
+    "id": "matts-creamy-white-chicken-chili",
+    "image": "assets/recipes/matts-white-chicken-chili.webp",
+    "imageType": "photo",
+    "imageTreatment": "AI filter",
+    "imageAlt": "Creamy white chicken chili topped with shredded cheese and cilantro, with lime wedges; family photo with AI filter.",
+    "instructionHeading": "Crockpot version",
+    "instructions": [
+      "Add the raw chicken tenderloins, great northern beans, lima beans, chicken broth, green chiles, diced onion, garlic powder, cumin, oregano, chili powder, salt, and pepper to the crockpot. For a thicker chili, mash one can of the great northern beans before adding.",
+      "Cook on low 6–7 hours or high 3–4 hours, until the chicken shreds easily.",
+      "Shred the chicken right in the pot with two forks.",
+      "Stir in the artichoke hearts (drained, roughly chopped), cream cheese, and Monterey Jack. Cover and cook 20–30 minutes more, until the cheese is melted and the chili is creamy.",
+      "Stir in the lime juice and cilantro. Taste and adjust salt.",
+      "Serve with tortilla chips, sour cream, extra cheese, and lime wedges."
+    ],
+    "additionalMethods": [
+      {
+        "title": "Pressure cooker version (chicken cooked first)",
+        "instructions": [
+          "Cook the chicken tenderloins first, then set aside and shred or chop.",
+          "Add the great northern beans, lima beans, chicken broth, green chiles, diced onion, garlic powder, cumin, oregano, chili powder, salt, and pepper to the pot. Mash one can of beans first if you want it thicker.",
+          "Seal and cook on high pressure for 5 minutes, then let it natural-release for 10 minutes before venting the rest.",
+          "Switch to Sauté on low. Stir in the cooked chicken, artichoke hearts (drained, roughly chopped), cream cheese, and Monterey Jack. Simmer 2–3 minutes, stirring, until the cheese melts and everything is heated through. (Dairy goes in after pressure cooking — under pressure it can curdle and scorch.)",
+          "Stir in the lime juice and cilantro. Taste and adjust salt.",
+          "Serve with tortilla chips, sour cream, extra cheese, and lime wedges."
+        ]
+      }
+    ],
+    "notes": "Either way, if it's thinner than you like at the end, mash a cup of beans against the side of the pot and simmer a few minutes to thicken."
+  }
+]
