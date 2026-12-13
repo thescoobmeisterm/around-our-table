@@ -1701,9 +1701,9 @@
       "Easter",
       "Potluck"
     ],
-    "image": "assets/recipes/generated/archive-horseradish-dill-devilled-eggs.webp",
+    "image": "assets/recipes/generated/archive-horseradish-dill-devilled-eggs-chatgpt.webp",
     "imageType": "generated",
-    "imageAlt": "AI-generated food illustration: empty hard-boiled egg-white halves filled with a tall piped swirl of yellow filling, no round yolk",
+    "imageAlt": "AI-generated image of horseradish-dill deviled eggs with piped yellow filling, fresh dill and paprika.",
     "imageWidth": 1024,
     "imageHeight": 683,
     "imageGeneration": {
@@ -1748,7 +1748,19 @@
     "occasions": [
       "Easter",
       "Potluck"
-    ]
+    ],
+    "image": "assets/recipes/generated/archive-les-oeufs-jeannette.webp",
+    "imageType": "generated",
+    "imageAlt": "AI-generated image of Les Oeufs Jeannette: stuffed egg halves.",
+    "imageWidth": 1024,
+    "imageHeight": 683,
+    "imageGeneration": {
+      "generator": "ChatGPT",
+      "model": "not-disclosed",
+      "source": "owner-supplied",
+      "recipeSha256": "83ffb5858a4a82ab020d0daa08f12c8b451e2d7cd0e5536435d1c8b7303596c7",
+      "reviewed": true
+    }
   },
   {
     "id": "archive-mandarin-orange-salad",
