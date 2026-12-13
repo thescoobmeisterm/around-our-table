@@ -1202,7 +1202,19 @@
       "Thanksgiving",
       "Christmas",
       "Easter"
-    ]
+    ],
+    "image": "assets/recipes/generated/archive-slow-cook-pork-roast.webp",
+    "imageType": "generated",
+    "imageAlt": "AI-generated food illustration: pile of shredded gray-brown pulled pork, no sliced roast and no pink meat",
+    "imageWidth": 1024,
+    "imageHeight": 768,
+    "imageGeneration": {
+      "model": "SG161222/RealVisXL_V5.0",
+      "modelRevision": "ac93e0dda1f6d448cae19bbfab8c5e720a5e48bc",
+      "seed": 509921025,
+      "recipeSha256": "52df516d0db8e72c53f8adc4cd58054931869c012c091d6fa9f07f2defa5c017",
+      "reviewed": true
+    }
   },
   {
     "id": "archive-sweet-spicy-glazed-salmon",
@@ -2781,6 +2793,18 @@
     "occasions": [
       "Thanksgiving",
       "Christmas"
-    ]
+    ],
+    "image": "assets/recipes/generated/archive-whipped-sweet-potatoes-and-bananas-with-honey.webp",
+    "imageType": "generated",
+    "imageAlt": "AI-generated food illustration: smooth orange mashed casserole with pecan streusel, no potato chunks",
+    "imageWidth": 1024,
+    "imageHeight": 768,
+    "imageGeneration": {
+      "model": "SG161222/RealVisXL_V5.0",
+      "modelRevision": "ac93e0dda1f6d448cae19bbfab8c5e720a5e48bc",
+      "seed": 1727914426,
+      "recipeSha256": "fff9cc7cdd62937ee2fb13cc4bab61461328a0bbbcaace49a6d1452c4dfa03bb",
+      "reviewed": true
+    }
   }
 ]
