@@ -33,7 +33,7 @@ New filter categories include Candy, Cookies, Frostings and Soups. Per owner app
 
 ## Real-photo submissions
 
-Generated recipe images display the exact owner-approved caption: **images cooked up by Matt using ai image generation**. A styled **Upload an actual photo** link beneath the image opens a GitHub issue with the recipe title and ID prefilled. It uses GitHub’s native image attachments and requires a GitHub account; no secret/token is shipped to the browser. This is a reviewed submission route, not a direct upload backend, automatic replacement, or automatically created PR.
+Generated recipe images display the exact owner-approved caption: **image cooked up by Matt using ai image generation**. A styled **Upload an actual photo** link beneath the image opens a GitHub issue with the recipe title and ID prefilled. It uses GitHub’s native image attachments and requires a GitHub account; no secret/token is shipped to the browser. This is a reviewed submission route, not a direct upload backend, automatic replacement, or automatically created PR.
 
 The form requests an actual finished-dish photo, photographer credit, treatment disclosure and publication permission. It warns that attachments are public and location metadata should be removed before upload. After review, publish a metadata-stripped derivative, set `imageType: photo` (and `imageTreatment: AI filter` only when appropriate), remove stale `imageGeneration` data, and retain the photographer’s credit. The generated caption then disappears automatically. The upload control is omitted from printed copies; the image’s AI disclosure remains.
 

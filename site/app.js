@@ -1,7 +1,7 @@
 const results=document.querySelector('#results'),search=document.querySelector('#search'),category=document.querySelector('#category'),occasion=document.querySelector('#occasion'),dialog=document.querySelector('dialog');
 let recipes=[];
 function el(tag,text,cls){const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n;}
-function image(recipe){const box=el('figure');const img=el('img');img.src=recipe.image;img.alt=recipe.imageAlt||recipe.title;img.loading='lazy';box.append(img);if(recipe.imageType==='generated')box.append(el('figcaption','images cooked up by Matt using ai image generation'));else if(recipe.imageTreatment==='AI filter')box.append(el('figcaption','Family photo with AI filter'));return box;}
+function image(recipe){const box=el('figure');const img=el('img');img.src=recipe.image;img.alt=recipe.imageAlt||recipe.title;img.loading='lazy';box.append(img);if(recipe.imageType==='generated')box.append(el('figcaption','image cooked up by Matt using ai image generation'));else if(recipe.imageTreatment==='AI filter')box.append(el('figcaption','Family photo with AI filter'));return box;}
 function photoSubmission(recipe){const link=el('a','Upload an actual photo','button photo-upload');const target=new URL('https://github.com/thescoobmeisterm/around-our-table/issues/new');target.searchParams.set('template','recipe-photo.md');target.searchParams.set('title',`Photo submission: ${recipe.title}`);target.searchParams.set('body',`## Recipe
 - Name: ${recipe.title}
 - Recipe ID: ${recipe.id}
