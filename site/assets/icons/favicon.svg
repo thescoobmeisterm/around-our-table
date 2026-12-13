@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Around Our Table</title>
+  <desc id="desc">An open cream cookbook with a terracotta cover, ribbon bookmark and heart on a sage green background.</desc>
+  <rect width="512" height="512" fill="#3f5641"/>
+  <g id="cookbook" transform="translate(256 256) scale(1.1) translate(-256 -256)">
+    <path d="M82 157Q166 130 256 170Q346 130 430 157L430 373Q345 350 256 390Q167 350 82 373Z" fill="#283e2d" opacity=".35" transform="translate(0 11)"/>
+    <path d="M74 150Q162 123 256 164Q350 123 438 150L438 365Q346 343 256 386Q166 343 74 365Z" fill="#b45839"/>
+    <path d="M90 137Q172 116 256 156L256 363Q171 326 90 347Z" fill="#fffaf0"/>
+    <path d="M256 156Q340 116 422 137L422 347Q341 326 256 363Z" fill="#eee5d2"/>
+    <path d="M256 157L256 361" stroke="#c9baa0" stroke-width="5"/>
+    <path d="M99 347Q173 329 250 364M263 364Q338 329 413 347" fill="none" stroke="#d3c5ac" stroke-width="4"/>
+    <path d="M122 241Q166 235 212 254M122 268Q166 262 212 281M122 295Q154 290 183 299" fill="none" stroke="#b9ad95" stroke-width="8" stroke-linecap="round"/>
+    <path d="M298 271Q340 257 384 264M298 298Q329 289 357 293" fill="none" stroke="#b9ad95" stroke-width="8" stroke-linecap="round"/>
+    <path d="M315 204C301 184 320 165 337 181C353 160 376 176 365 195C357 209 343 218 337 223C330 218 321 212 315 204Z" fill="#b45839"/>
+    <g fill="#3f5641">
+      <path d="M148 210Q166 194 180 178" fill="none" stroke="#3f5641" stroke-width="5" stroke-linecap="round"/>
+      <path d="M157 202Q137 201 138 182Q157 181 157 202Z"/>
+      <path d="M168 190Q170 170 188 172Q186 190 168 190Z"/>
+    </g>
+    <path d="M215 341L231 346L231 397L223 390L215 394Z" fill="#b45839"/>
+  </g>
+</svg>

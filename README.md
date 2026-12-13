@@ -31,6 +31,12 @@ Imported records use `archiveText` (the complete original body, preserving line 
 
 New filter categories include Candy, Cookies, Frostings and Soups. Per owner approval, the seven formerly Internet-credited entries display `Greg Davis - adapted from an online recipe` using `creditLine`, with the unknown original source explicitly acknowledged. Preserve named outside sources in `sourceCredit` and `copyrightNotice`; never claim their original work is family-owned. `safetySources` links and `editorialNotes` must appear in both recipe and print views.
 
+## App and bookmark icons
+
+The open-cookbook icon uses the site’s sage green, warm cream and terracotta palette. The editable master is `site/assets/icons/cookbook.svg`; `node scripts/generate-icons.mjs` regenerates favicon, opaque 180px iOS touch icon, 192/512px app icons and a separately padded maskable icon. Regeneration requires the existing Playwright Chromium installation and Python/Pillow.
+
+`site/site.webmanifest` uses relative URLs for the GitHub Pages project path. iOS metadata supports Add to Home Screen with the Around Our Table label and standalone display. No offline support is claimed. In Safari, open the site, choose Share → Add to Home Screen; if an older icon was already saved, remove and re-add it. A physical iOS installation has not been verified by the automated tests.
+
 ## Privacy
 
 The repository and website are public. Publish only approved recipes/photos/stories. Do not publish private contact details, personal correspondence, raw intake attachments or photo location metadata. Strip photo EXIF/location metadata before adding public assets. No accounts, analytics, database, or upload service is configured. Recipe intake currently happens through the cookbook chat, not a website submission form.
