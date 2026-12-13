@@ -112,7 +112,19 @@
     "occasions": [
       "Breakfast or brunch",
       "Everyday"
-    ]
+    ],
+    "image": "assets/recipes/generated/archive-banana-bread.webp",
+    "imageType": "generated",
+    "imageAlt": "AI-generated food illustration: sliced golden banana loaf bread, soft moist tan crumb with a few chopped walnuts, one loaf with two slices on a plate",
+    "imageWidth": 1024,
+    "imageHeight": 768,
+    "imageGeneration": {
+      "model": "SG161222/RealVisXL_V5.0",
+      "modelRevision": "ac93e0dda1f6d448cae19bbfab8c5e720a5e48bc",
+      "seed": 1498054096,
+      "recipeSha256": "a22695ad6cabb48f96975abbcf552cce9f58c2dab5cb0678b3e3cae645caf01c",
+      "reviewed": true
+    }
   },
   {
     "id": "archive-cranberry-bread",
@@ -124,7 +136,19 @@
     "occasions": [
       "Christmas",
       "Thanksgiving"
-    ]
+    ],
+    "image": "assets/recipes/generated/archive-cranberry-bread.webp",
+    "imageType": "generated",
+    "imageAlt": "AI-generated food illustration: sliced cranberry orange quick bread, pale golden crumb studded with red cranberries and chopped walnuts, browned loaf crust",
+    "imageWidth": 1024,
+    "imageHeight": 768,
+    "imageGeneration": {
+      "model": "SG161222/RealVisXL_V5.0",
+      "modelRevision": "ac93e0dda1f6d448cae19bbfab8c5e720a5e48bc",
+      "seed": 2219742560,
+      "recipeSha256": "3229ea18863c3b5dd4e88e5b667829c82f74d987fd392c4dec24f64551f8f7a8",
+      "reviewed": true
+    }
   },
   {
     "id": "archive-easy-sweet-cornbread",
@@ -137,7 +161,19 @@
       "Weeknight dinner",
       "Potluck",
       "Everyday"
-    ]
+    ],
+    "image": "assets/recipes/generated/archive-easy-sweet-cornbread.webp",
+    "imageType": "generated",
+    "imageAlt": "AI-generated food illustration: thick squares of fluffy sweet yellow cornbread, finely textured golden crumb, browned top, baked in a rectangular pan",
+    "imageWidth": 1024,
+    "imageHeight": 768,
+    "imageGeneration": {
+      "model": "SG161222/RealVisXL_V5.0",
+      "modelRevision": "ac93e0dda1f6d448cae19bbfab8c5e720a5e48bc",
+      "seed": 1695136775,
+      "recipeSha256": "2534bb488a8c1da4d4b0066fc4ad48aae28935112fb248a129fba4ba1207f773",
+      "reviewed": true
+    }
   },
   {
     "id": "archive-pumpkin-bread",
@@ -149,7 +185,19 @@
     "occasions": [
       "Thanksgiving",
       "Halloween"
-    ]
+    ],
+    "image": "assets/recipes/generated/archive-pumpkin-bread.webp",
+    "imageType": "generated",
+    "imageAlt": "AI-generated food illustration: sliced pumpkin spice loaf, moist orange-brown crumb with raisins and walnuts, warm brown crust",
+    "imageWidth": 1024,
+    "imageHeight": 768,
+    "imageGeneration": {
+      "model": "SG161222/RealVisXL_V5.0",
+      "modelRevision": "ac93e0dda1f6d448cae19bbfab8c5e720a5e48bc",
+      "seed": 172599308,
+      "recipeSha256": "2229811f1148790edd198cf917f714ad7122956b49031a9b5f1765d4bc317d5c",
+      "reviewed": true
+    }
   },
   {
     "id": "archive-squash-patties",
@@ -161,7 +209,19 @@
     "occasions": [
       "Breakfast or brunch",
       "Everyday"
-    ]
+    ],
+    "image": "assets/recipes/generated/archive-squash-patties.webp",
+    "imageType": "generated",
+    "imageAlt": "AI-generated food illustration: three pan-fried patties of ground yellow summer squash and onion, pale yellow vegetable interior, crispy golden edges, not potato hash browns",
+    "imageWidth": 1024,
+    "imageHeight": 768,
+    "imageGeneration": {
+      "model": "SG161222/RealVisXL_V5.0",
+      "modelRevision": "ac93e0dda1f6d448cae19bbfab8c5e720a5e48bc",
+      "seed": 781995344,
+      "recipeSha256": "e029b9bd2f85f806adf2cec4bfbfbe17d5efcbc7c3b01b37297462324554e5ce",
+      "reviewed": true
+    }
   },
   {
     "id": "archive-zucchini-bread",
@@ -173,7 +233,19 @@
     "occasions": [
       "Breakfast or brunch",
       "Everyday"
-    ]
+    ],
+    "image": "assets/recipes/generated/archive-zucchini-bread.webp",
+    "imageType": "generated",
+    "imageAlt": "AI-generated food illustration: sliced cinnamon zucchini quick bread, brown crust, moist tan crumb with tiny green zucchini flecks and chopped nuts",
+    "imageWidth": 1024,
+    "imageHeight": 768,
+    "imageGeneration": {
+      "model": "SG161222/RealVisXL_V5.0",
+      "modelRevision": "ac93e0dda1f6d448cae19bbfab8c5e720a5e48bc",
+      "seed": 1547890817,
+      "recipeSha256": "c2b11b4a251ee4320edf5864f24080afc178fb5bacac72d14aab2a15ec5685d2",
+      "reviewed": true
+    }
   },
   {
     "id": "archive-5-minute-chocolate-fudge",
@@ -185,7 +257,19 @@
     "occasions": [
       "Christmas",
       "Everyday"
-    ]
+    ],
+    "image": "assets/recipes/generated/archive-5-minute-chocolate-fudge.webp",
+    "imageType": "generated",
+    "imageAlt": "AI-generated food illustration: small squares of smooth dark chocolate marshmallow fudge with chopped nuts, firm cut edges and a creamy dense center",
+    "imageWidth": 1024,
+    "imageHeight": 768,
+    "imageGeneration": {
+      "model": "SG161222/RealVisXL_V5.0",
+      "modelRevision": "ac93e0dda1f6d448cae19bbfab8c5e720a5e48bc",
+      "seed": 1633951815,
+      "recipeSha256": "01c087fad2009927fb742447233d6aa673553607aff4e69e1945d8c17092a364",
+      "reviewed": true
+    }
   },
   {
     "id": "archive-chocolate-almond-toffee-crunch",
@@ -197,7 +281,19 @@
     "occasions": [
       "Christmas",
       "Everyday"
-    ]
+    ],
+    "image": "assets/recipes/generated/archive-chocolate-almond-toffee-crunch.webp",
+    "imageType": "generated",
+    "imageAlt": "AI-generated food illustration: broken flat graham cracker toffee, golden caramel layer visible under chocolate and sliced almonds, not stacked bars",
+    "imageWidth": 1024,
+    "imageHeight": 768,
+    "imageGeneration": {
+      "model": "SG161222/RealVisXL_V5.0",
+      "modelRevision": "ac93e0dda1f6d448cae19bbfab8c5e720a5e48bc",
+      "seed": 3762491861,
+      "recipeSha256": "37a65f0839fb05a7193706ab3e0066729a9caf47c51c3f611348af54d71b3916",
+      "reviewed": true
+    }
   },
   {
     "id": "archive-chocolate-buckeyes",
@@ -209,7 +305,19 @@
     "occasions": [
       "Christmas",
       "Everyday"
-    ]
+    ],
+    "image": "assets/recipes/generated/archive-chocolate-buckeyes.webp",
+    "imageType": "generated",
+    "imageAlt": "AI-generated food illustration: round peanut butter buckeye candies dipped in dark chocolate, small circular tan peanut butter centers exposed at the top",
+    "imageWidth": 1024,
+    "imageHeight": 768,
+    "imageGeneration": {
+      "model": "SG161222/RealVisXL_V5.0",
+      "modelRevision": "ac93e0dda1f6d448cae19bbfab8c5e720a5e48bc",
+      "seed": 92173762,
+      "recipeSha256": "424ebbb3a34616e524c33b0505c7ad2bb4b81ba35fd59b5a3fc6dd96cf8f06b4",
+      "reviewed": true
+    }
   },
   {
     "id": "archive-peanut-brittle",
@@ -222,7 +330,19 @@
       "Christmas",
       "Halloween",
       "Everyday"
-    ]
+    ],
+    "image": "assets/recipes/generated/archive-peanut-brittle.webp",
+    "imageType": "generated",
+    "imageAlt": "AI-generated food illustration: thin amber peanut brittle shards filled with whole roasted peanuts, translucent crisp golden caramel candy",
+    "imageWidth": 1024,
+    "imageHeight": 768,
+    "imageGeneration": {
+      "model": "SG161222/RealVisXL_V5.0",
+      "modelRevision": "ac93e0dda1f6d448cae19bbfab8c5e720a5e48bc",
+      "seed": 2920264988,
+      "recipeSha256": "3f129026752a6bade8497f85d3e9de6a901da8ddd48c8e267367ca02e2a8fd1c",
+      "reviewed": true
+    }
   },
   {
     "id": "archive-pralines",
@@ -234,7 +354,19 @@
     "occasions": [
       "Christmas",
       "Everyday"
-    ]
+    ],
+    "image": "assets/recipes/generated/archive-pralines.webp",
+    "imageType": "generated",
+    "imageAlt": "AI-generated food illustration: spoon-dropped tan pecan praline patties, creamy light-brown sugar candy with whole pecans, not chocolate truffles",
+    "imageWidth": 1024,
+    "imageHeight": 768,
+    "imageGeneration": {
+      "model": "SG161222/RealVisXL_V5.0",
+      "modelRevision": "ac93e0dda1f6d448cae19bbfab8c5e720a5e48bc",
+      "seed": 2073824621,
+      "recipeSha256": "dc942a2bbd6ddd5dcefb014152035f3076c251269c2177cf0fd123348904e73b",
+      "reviewed": true
+    }
   },
   {
     "id": "archive-short-cut-fudge",
@@ -246,7 +378,19 @@
     "occasions": [
       "Christmas",
       "Everyday"
-    ]
+    ],
+    "image": "assets/recipes/generated/archive-short-cut-fudge.webp",
+    "imageType": "generated",
+    "imageAlt": "AI-generated food illustration: neat squares of dense milk chocolate condensed-milk fudge with chopped nuts, rich brown satin surfaces",
+    "imageWidth": 1024,
+    "imageHeight": 768,
+    "imageGeneration": {
+      "model": "SG161222/RealVisXL_V5.0",
+      "modelRevision": "ac93e0dda1f6d448cae19bbfab8c5e720a5e48bc",
+      "seed": 2904572699,
+      "recipeSha256": "6d942c7389e81a95a78daaa88800b1f5447aa0f071972cf449615e23eb8ab3df",
+      "reviewed": true
+    }
   },
   {
     "id": "archive-banana-cookies",
@@ -257,7 +401,19 @@
     "archiveText": "Cream:\n¼ cup shortening\n¾ cup sugar\n1 egg, beaten\n\nSift in:\n1½ cups flour\n¼ teaspoon baking powder\n½ teaspoon baking soda\n½ teaspoon salt\n\nMix in:\n2 bananas, mashed\n1 teaspoon vanilla\n\nDrop on greased pans.  Bake for 15 minutes in a 375 degree F. oven.",
     "occasions": [
       "Everyday"
-    ]
+    ],
+    "image": "assets/recipes/generated/archive-banana-cookies.webp",
+    "imageType": "generated",
+    "imageAlt": "AI-generated food illustration: soft golden banana drop cookies, irregular rounded mounds, lightly browned edges, plain without icing or chocolate",
+    "imageWidth": 1024,
+    "imageHeight": 768,
+    "imageGeneration": {
+      "model": "SG161222/RealVisXL_V5.0",
+      "modelRevision": "ac93e0dda1f6d448cae19bbfab8c5e720a5e48bc",
+      "seed": 3796325209,
+      "recipeSha256": "bd988e7bad79efe8237f28f0660e548a85e242be9ede1f17f67af956ff17e2f0",
+      "reviewed": true
+    }
   },
   {
     "id": "archive-classic-spritz-cookies",
@@ -268,7 +424,19 @@
     "archiveText": "1 cup butter, softened\n⅔ cup sugar\n2 egg yolks\n1 egg\n1 teaspoon almond extract\n2½ cups flour\nFood coloring (optional)\n\nPreheat oven to 350 degrees F.  Cream butter.  Add sugar gradually, until well blended.  Add egg yolks, egg & almond extract.  Mix in flour until well combined.  (If food coloring is desired, add now.)  Spoon some dough into cookie press and squeeze cookies onto ungreased cookie sheet and decorate with colored sugars and dried fruit, if desired.  Bake approximately 6-8 minutes.",
     "occasions": [
       "Christmas"
-    ]
+    ],
+    "image": "assets/recipes/generated/archive-classic-spritz-cookies.webp",
+    "imageType": "generated",
+    "imageAlt": "AI-generated food illustration: small pale golden buttery spritz cookies, delicate ridged rosettes and star shapes from a cookie press, tiny colored sugar accents",
+    "imageWidth": 1024,
+    "imageHeight": 768,
+    "imageGeneration": {
+      "model": "SG161222/RealVisXL_V5.0",
+      "modelRevision": "ac93e0dda1f6d448cae19bbfab8c5e720a5e48bc",
+      "seed": 543142642,
+      "recipeSha256": "bbec4936f5c35f25a92b91100ed037c6165c309f7f3b91dd4c07d0af2683f4c5",
+      "reviewed": true
+    }
   },
   {
     "id": "archive-holiday-cut-out-cookies",
@@ -281,7 +449,19 @@
       "Christmas",
       "Halloween",
       "Easter"
-    ]
+    ],
+    "image": "assets/recipes/generated/archive-holiday-cut-out-cookies.webp",
+    "imageType": "generated",
+    "imageAlt": "AI-generated food illustration: plain golden sugar cookies cut into stars and trees, crisp defined edges, unfrosted buttery surfaces",
+    "imageWidth": 1024,
+    "imageHeight": 768,
+    "imageGeneration": {
+      "model": "SG161222/RealVisXL_V5.0",
+      "modelRevision": "ac93e0dda1f6d448cae19bbfab8c5e720a5e48bc",
+      "seed": 3941064710,
+      "recipeSha256": "43155942d1f5b3910bcb4df09a95cc8092252803d60ef52bc2346ad4f717b773",
+      "reviewed": true
+    }
   },
   {
     "id": "archive-lemon-bites",
@@ -304,7 +484,19 @@
     "occasions": [
       "Christmas",
       "Halloween"
-    ]
+    ],
+    "image": "assets/recipes/generated/archive-molasses-crinkles.webp",
+    "imageType": "generated",
+    "imageAlt": "AI-generated food illustration: dark brown molasses spice cookies, round thick centers, deeply crackled tops crusted with sugar crystals",
+    "imageWidth": 1024,
+    "imageHeight": 768,
+    "imageGeneration": {
+      "model": "SG161222/RealVisXL_V5.0",
+      "modelRevision": "ac93e0dda1f6d448cae19bbfab8c5e720a5e48bc",
+      "seed": 15638049,
+      "recipeSha256": "90e70b2d70dd2a68401748938e833c45bcec76a6183e01976488f32ae93e806d",
+      "reviewed": true
+    }
   },
   {
     "id": "archive-neiman-marcus-cookies",
@@ -316,7 +508,19 @@
     "occasions": [
       "Everyday",
       "Potluck"
-    ]
+    ],
+    "image": "assets/recipes/generated/archive-neiman-marcus-cookies.webp",
+    "imageType": "generated",
+    "imageAlt": "AI-generated food illustration: golden oatmeal chocolate chip cookies packed with chocolate chips and chopped nuts, slightly craggy browned surfaces",
+    "imageWidth": 1024,
+    "imageHeight": 768,
+    "imageGeneration": {
+      "model": "SG161222/RealVisXL_V5.0",
+      "modelRevision": "ac93e0dda1f6d448cae19bbfab8c5e720a5e48bc",
+      "seed": 494079251,
+      "recipeSha256": "a293edc123dc0a993e62ce241efa5fa9382aa60a96e7b50222397290d4a1b745",
+      "reviewed": true
+    }
   },
   {
     "id": "archive-oatmeal-drop-cookies",
@@ -327,7 +531,19 @@
     "archiveText": "Mix together thoroughly:\n½ cup soft shortening\n1¼ cups sugar\n2 eggs\n6 tablespoons molasses\n\nSift together and stir in:\n1¾ cups sifted flour\n1 teaspoon baking soda\n1 teaspoon salt\n1 teaspoon cinnamon\n\nStir in:\n2 cups rolled oats\n½ cup cut-up nuts\n1 cup raisins\n\nDrop rounded teaspoonfuls about 2” apart on lightly greased baking sheet.  Bake at 400 degrees F. for 8 to 10 minutes until lightly browned.\n\nYield:  5 dozen 2½” cookies.",
     "occasions": [
       "Everyday"
-    ]
+    ],
+    "image": "assets/recipes/generated/archive-oatmeal-drop-cookies.webp",
+    "imageType": "generated",
+    "imageAlt": "AI-generated food illustration: rustic oatmeal raisin drop cookies, coarse oat texture, dark raisins and chopped nuts, golden brown edges",
+    "imageWidth": 1024,
+    "imageHeight": 768,
+    "imageGeneration": {
+      "model": "SG161222/RealVisXL_V5.0",
+      "modelRevision": "ac93e0dda1f6d448cae19bbfab8c5e720a5e48bc",
+      "seed": 748228623,
+      "recipeSha256": "ca96bc1140a7b1859f9fd1a8eddadd542cc32a19b55138488406743e724a7b09",
+      "reviewed": true
+    }
   },
   {
     "id": "archive-old-fashioned-sour-cream-drops",
@@ -338,7 +554,19 @@
     "archiveText": "Mix together thoroughly:\n½ cup soft shortening\n1½ cups sugar\n2 eggs\n\nStir in:\n1 cup thick sour cream\n1 teaspoon vanilla\n\nSift together and stir in:\n2¾ cups sifted flour\n½ teaspoon baking soda\n½ teaspoon baking powder\n½ teaspoon salt\n\nChill at least 1 hour.  Drop rounded teaspoonfuls about 2” apart on ungreased baking sheet.  Bake at 400 degrees F. for 8 to 10 minutes until delicately browned, just until, when touched lightly with finger, almost no imprint remains.\n\nYield:  About 5 dozen 2½” cookies.",
     "occasions": [
       "Everyday"
-    ]
+    ],
+    "image": "assets/recipes/generated/archive-old-fashioned-sour-cream-drops.webp",
+    "imageType": "generated",
+    "imageAlt": "AI-generated food illustration: pale golden soft sour cream drop cookies, rounded fluffy cake-like mounds, plain unfrosted tops",
+    "imageWidth": 1024,
+    "imageHeight": 768,
+    "imageGeneration": {
+      "model": "SG161222/RealVisXL_V5.0",
+      "modelRevision": "ac93e0dda1f6d448cae19bbfab8c5e720a5e48bc",
+      "seed": 2613593857,
+      "recipeSha256": "361fe17f22976dcfc8f149c9c8a86caf71f8c48313f6f539d6f36cce366e71c2",
+      "reviewed": true
+    }
   },
   {
     "id": "archive-pizzeles",
@@ -350,7 +578,19 @@
     "occasions": [
       "Christmas",
       "Easter"
-    ]
+    ],
+    "image": "assets/recipes/generated/archive-pizzeles.webp",
+    "imageType": "generated",
+    "imageAlt": "AI-generated food illustration: thin round golden Italian pizzelle cookies, delicate embossed snowflake waffle patterns, flat crisp cookies stacked loosely",
+    "imageWidth": 1024,
+    "imageHeight": 768,
+    "imageGeneration": {
+      "model": "SG161222/RealVisXL_V5.0",
+      "modelRevision": "ac93e0dda1f6d448cae19bbfab8c5e720a5e48bc",
+      "seed": 2585496799,
+      "recipeSha256": "dbbb49cec90761f29985412eb81544fa19125f33e5f447ecd97627f8d4b6d8b3",
+      "reviewed": true
+    }
   },
   {
     "id": "archive-polish-chruscki",
@@ -362,7 +602,19 @@
     "occasions": [
       "Christmas",
       "Easter"
-    ]
+    ],
+    "image": "assets/recipes/generated/archive-polish-chruscki.webp",
+    "imageType": "generated",
+    "imageAlt": "AI-generated food illustration: flat bow-tie ribbons of fried dough covered in powdered sugar, thin crisp strips lying flat, not a crescent roll",
+    "imageWidth": 1024,
+    "imageHeight": 768,
+    "imageGeneration": {
+      "model": "SG161222/RealVisXL_V5.0",
+      "modelRevision": "ac93e0dda1f6d448cae19bbfab8c5e720a5e48bc",
+      "seed": 664760243,
+      "recipeSha256": "14b119d31fb45b659509676e11e9e8230230ac101e21d5fa3486bb61a392bf16",
+      "reviewed": true
+    }
   },
   {
     "id": "archive-snickerdoodles",
@@ -373,7 +625,19 @@
     "archiveText": "Mix together thoroughly:\n1 cup soft shortening\n1½ cups sugar\n2 eggs\n\nSift together and stir in:\n2¾ cups sifted flour\n2 teaspoons cream of tartar\n1 teaspoon baking soda\n½ teaspoon salt\n\nChill dough.  Roll into balls the size of small walnuts.  Roll in mixture of 2 tablespoons sugar and 2 teaspoons cinnamon.  Place about 2” apart on parchment paper lined cookie sheet.  Bake at 400 degrees F. for 8 to 10 minutes until lightly browned…but still soft.  (These cookies puff up at first…then flatten out with crinkled tops.)\n\nYield:  About 5 dozen 2” cookies.",
     "occasions": [
       "Everyday"
-    ]
+    ],
+    "image": "assets/recipes/generated/archive-snickerdoodles.webp",
+    "imageType": "generated",
+    "imageAlt": "AI-generated food illustration: round snickerdoodle cookies, golden tan cracked tops covered with cinnamon sugar, soft thick middles",
+    "imageWidth": 1024,
+    "imageHeight": 768,
+    "imageGeneration": {
+      "model": "SG161222/RealVisXL_V5.0",
+      "modelRevision": "ac93e0dda1f6d448cae19bbfab8c5e720a5e48bc",
+      "seed": 3667431242,
+      "recipeSha256": "05f2fa089c3e7018e1d88eda3554853693924bb3e4650d5bb5a32148f5038f22",
+      "reviewed": true
+    }
   },
   {
     "id": "archive-apple-delights",
@@ -384,7 +648,19 @@
     "archiveText": "1 package of pie crust mix\n1 can (21 oz.) apple pie filling\n½ cup raisins\n1 cup confectioners’ sugar\n1 to 2 tablespoons milk\n\nHeat oven to 450 degrees F.  Prepare pastry for 9-inch Two-crust Pie as directed on package except – roll half of dough into 13x9-inch rectangle; place on ungreased baking sheet.  Stir together pie filling and raisins; spread evenly over pastry to within ¾-inch of edge.  Roll out remaining dough for top crust; place over filling.  Pinch edges together securely; cut slits in tope to allow steam to escape.  Bake about 20 minutes or until golden brown.  Mix confectioners’ sugar and milk until smooth; spread over top.  Cool; cut into squares or strips.\n\nYield:  About 15 servings",
     "occasions": [
       "Everyday"
-    ]
+    ],
+    "image": "assets/recipes/generated/archive-apple-delights.webp",
+    "imageType": "generated",
+    "imageAlt": "AI-generated food illustration: rectangular apple pastry squares, thin flaky top and bottom pie crust, apple and raisin filling, glossy white sugar glaze",
+    "imageWidth": 1024,
+    "imageHeight": 768,
+    "imageGeneration": {
+      "model": "SG161222/RealVisXL_V5.0",
+      "modelRevision": "ac93e0dda1f6d448cae19bbfab8c5e720a5e48bc",
+      "seed": 1596913609,
+      "recipeSha256": "e571256f0a63d293fb7a533a28cf58e187c8dfe3d38b3ecd0c6ac4722eb035fe",
+      "reviewed": true
+    }
   },
   {
     "id": "archive-bread-pudding-with-lemon-sauce",
@@ -396,7 +672,19 @@
     "occasions": [
       "Christmas",
       "Easter"
-    ]
+    ],
+    "image": "assets/recipes/generated/archive-bread-pudding-with-lemon-sauce.webp",
+    "imageType": "generated",
+    "imageAlt": "AI-generated food illustration: golden baked bread pudding with pineapple pieces, soft bread cubes and a lightly browned top, creamy lemon sauce poured beside a serving",
+    "imageWidth": 1024,
+    "imageHeight": 768,
+    "imageGeneration": {
+      "model": "SG161222/RealVisXL_V5.0",
+      "modelRevision": "ac93e0dda1f6d448cae19bbfab8c5e720a5e48bc",
+      "seed": 3553408005,
+      "recipeSha256": "ef245a0d2d700efaec81e432a43e1ff9a5e7deaac461c9cd0ddc5fe68352fe6a",
+      "reviewed": true
+    }
   },
   {
     "id": "archive-cherry-pineapple-dump-cake",
@@ -408,7 +696,19 @@
     "occasions": [
       "Potluck",
       "Everyday"
-    ]
+    ],
+    "image": "assets/recipes/generated/archive-cherry-pineapple-dump-cake.webp",
+    "imageType": "generated",
+    "imageAlt": "AI-generated food illustration: spooned cherry pineapple dump cake, glossy red cherries and golden pineapple under a crumbly buttery yellow cake topping",
+    "imageWidth": 1024,
+    "imageHeight": 768,
+    "imageGeneration": {
+      "model": "SG161222/RealVisXL_V5.0",
+      "modelRevision": "ac93e0dda1f6d448cae19bbfab8c5e720a5e48bc",
+      "seed": 2800317059,
+      "recipeSha256": "a3ba80013f6cd9ffd2e0b923e9ef19bfed2059a1c5855f98bce7120f26f5559b",
+      "reviewed": true
+    }
   },
   {
     "id": "archive-chocolate-cheesecake",
@@ -430,7 +730,19 @@
     "archiveText": "1 Keebler Ready-Crust, Graham Cracker pie crust\n1 package (8 ounce) cream cheese, softened\n1/3 cup sugar\n1 cup sour cream\n2 teaspoons vanilla\n1 (8 ounce) container frozen whipped topping, thawed\n1 cup (6 ounce) mini chocolate chips\nGarnish:  whipped topping, chocolate shavings or fruit\n\nBeat cream cheese until smooth; gradually beat in sugar.  Blend in sour cream and vanilla.  Fold in whipped topping, blending well.  Stir in mini chocolate chips.  Spoon into crust.  Chill until set, at least 4 hours.  Garnish with whatever you desire.",
     "occasions": [
       "Everyday"
-    ]
+    ],
+    "image": "assets/recipes/generated/archive-chocolate-chip-cheesecake.webp",
+    "imageType": "generated",
+    "imageAlt": "AI-generated food illustration: no-bake pale cream cheesecake slice, small chocolate chips throughout fluffy filling, graham cracker crust, no baked browned top",
+    "imageWidth": 1024,
+    "imageHeight": 768,
+    "imageGeneration": {
+      "model": "SG161222/RealVisXL_V5.0",
+      "modelRevision": "ac93e0dda1f6d448cae19bbfab8c5e720a5e48bc",
+      "seed": 565117083,
+      "recipeSha256": "24cc2b92ea05a68bdf833cc3a05fafff62f97891f8dc8a76adfa79f874615612",
+      "reviewed": true
+    }
   },
   {
     "id": "archive-cream-horns",
@@ -452,7 +764,19 @@
     "archiveText": "4 cups apples, peeled and chopped\n2 cups sugar (over apples)\n2 cups flour\n1 teaspoon cinnamon (in flour)\n1½ teaspoon baking soda (in flour)\n1 tablespoon vanilla\n2 eggs, beaten\n1 cup nuts\n¾ cup oil\n½ teaspoon salt\n\nMix all together and bake in 350 degree F. oven until golden brown.\n\nGlaze:\n1 cup sugar\n½ cup butter\n1 tablespoon white corn syrup\n½ cup buttermilk\n½ teaspoon baking soda\n1 teaspoon vanilla\n\nBoil mixture 1 minute, then pour over cake while hot.",
     "occasions": [
       "Everyday"
-    ]
+    ],
+    "image": "assets/recipes/generated/archive-fresh-apple-cake.webp",
+    "imageType": "generated",
+    "imageAlt": "AI-generated food illustration: rustic moist apple cake square with apple chunks and chopped nuts, warm golden brown buttermilk glaze soaking into the top",
+    "imageWidth": 1024,
+    "imageHeight": 768,
+    "imageGeneration": {
+      "model": "SG161222/RealVisXL_V5.0",
+      "modelRevision": "ac93e0dda1f6d448cae19bbfab8c5e720a5e48bc",
+      "seed": 2520924459,
+      "recipeSha256": "0b6cd0b28c1acbe2aef9477e24dca90241742205eb5e3ef0adab3ac479c3bec6",
+      "reviewed": true
+    }
   },
   {
     "id": "archive-fresh-blueberry-cobbler",
@@ -463,7 +787,19 @@
     "archiveText": "½ cup sugar\n1 tablespoon cornstarch\n4 cups fresh blueberries\n1 teaspoon lemon juice\n1 cup all-purpose flour\n1 tablespoon sugar\n1½ teaspoons baking powder\n½ teaspoon salt\n3 tablespoons shortening\n½ cup milk\n\nBlend ½ cup sugar and the cornstarch in small saucepan.  Stir in blueberries and lemon juice.  Cook, stirring constantly, until mixture thickens and boils.  Boil and stir 1 minute.  Pour mixture into 2-quart casserole.  Heat oven to 400 degrees F.  Stir together flour, 1 tablespoon sugar, the baking powder and salt.  Add shortening and milk.  Cut through shortening with fork 6 times; mix until dough forms a ball.  Drop mixture by spoonfuls onto hot fruit.  Bake 25 to 30 minutes or until biscuit topping is golden brown.  Serve warm and, if desire, with cream.\n\nYield:  6 to 8 servings",
     "occasions": [
       "Summer cookout"
-    ]
+    ],
+    "image": "assets/recipes/generated/archive-fresh-blueberry-cobbler.webp",
+    "imageType": "generated",
+    "imageAlt": "AI-generated food illustration: blueberry cobbler with glossy deep purple blueberry filling and golden spoon-dropped biscuit topping in a ceramic baking dish",
+    "imageWidth": 1024,
+    "imageHeight": 768,
+    "imageGeneration": {
+      "model": "SG161222/RealVisXL_V5.0",
+      "modelRevision": "ac93e0dda1f6d448cae19bbfab8c5e720a5e48bc",
+      "seed": 3599284959,
+      "recipeSha256": "c87757ad4bf2fb00873d422254eadc8d1e411c159d93423d1f7e9a10bef95f1b",
+      "reviewed": true
+    }
   },
   {
     "id": "archive-fresh-cherry-cobbler",
@@ -474,7 +810,19 @@
     "archiveText": "1¼ cups sugar\n3 tablespoons cornstarch\n4 cups fresh red tart cherries, pitted\n¼ teaspoon almond extract\n1 cup all-purpose flour\n1 tablespoon sugar\n1½ teaspoons baking powder\n½ teaspoon salt\n3 tablespoons shortening\n½ cup milk\n\nHeat oven to 400 degrees F.  Blend 1¼ cups sugar and the cornstarch in small saucepan.  Stir in cherries and extract.  Cook, stirring constantly, until mixture thickens and boils.  Boil and stir 1 minute.  Pour mixture into 2-quart casserole.  Stir together flour, 1 tablespoon sugar, the baking powder and salt.  Add shortening and milk.  Cut through shortening with fork 6 times; mix until dough forms a ball.  Drop by spoonfuls onto hot fruit.  Bake 25 to 30 minutes or until biscuit topping is golden brown.  Serve warm and, if desired, with cream.\n\nYield:  6 to 8 servings",
     "occasions": [
       "Summer cookout"
-    ]
+    ],
+    "image": "assets/recipes/generated/archive-fresh-cherry-cobbler.webp",
+    "imageType": "generated",
+    "imageAlt": "AI-generated food illustration: cherry cobbler with glossy red tart cherries and golden spoon-dropped biscuit topping in a ceramic baking dish",
+    "imageWidth": 1024,
+    "imageHeight": 768,
+    "imageGeneration": {
+      "model": "SG161222/RealVisXL_V5.0",
+      "modelRevision": "ac93e0dda1f6d448cae19bbfab8c5e720a5e48bc",
+      "seed": 3818572213,
+      "recipeSha256": "52cbf50479c1a19b02ae21c722b98a5d4977cecde1de812931e4fc2ad66c5cd7",
+      "reviewed": true
+    }
   },
   {
     "id": "archive-mixed-sugared-nuts",
@@ -486,7 +834,19 @@
     "occasions": [
       "Christmas",
       "Halloween"
-    ]
+    ],
+    "image": "assets/recipes/generated/archive-mixed-sugared-nuts.webp",
+    "imageType": "generated",
+    "imageAlt": "AI-generated food illustration: mixed roasted cashews, pecan halves and blanched almonds coated with a crisp cinnamon sugar crust in a small bowl",
+    "imageWidth": 1024,
+    "imageHeight": 768,
+    "imageGeneration": {
+      "model": "SG161222/RealVisXL_V5.0",
+      "modelRevision": "ac93e0dda1f6d448cae19bbfab8c5e720a5e48bc",
+      "seed": 2374009358,
+      "recipeSha256": "777d2775f39df4859b47127513d5f206e6b8bd64c3c9fee8a5ed88feaead3fba",
+      "reviewed": true
+    }
   },
   {
     "id": "archive-pie-crust",
@@ -499,7 +859,19 @@
       "Thanksgiving",
       "Christmas",
       "Everyday"
-    ]
+    ],
+    "image": "assets/recipes/generated/archive-pie-crust.webp",
+    "imageType": "generated",
+    "imageAlt": "AI-generated food illustration: empty golden baked pie crust in a round pie dish, delicate flaky layers and crimped rim, no filling",
+    "imageWidth": 1024,
+    "imageHeight": 768,
+    "imageGeneration": {
+      "model": "SG161222/RealVisXL_V5.0",
+      "modelRevision": "ac93e0dda1f6d448cae19bbfab8c5e720a5e48bc",
+      "seed": 1905493731,
+      "recipeSha256": "226057ce273cd69a757f6bba2c02777ec97e4f74079d4f2f3be7acf2b09a539d",
+      "reviewed": true
+    }
   },
   {
     "id": "archive-restaurant-cheesecake",
@@ -510,7 +882,19 @@
     "archiveText": "Crust:\n2 cups crushed graham crackers\n½ cup melted butter\n2½ tablespoons brown sugar\n1 teaspoon cinnamon\n\nFilling:\n1½ lb. cream cheese\n1 cup sugar\n2 tablespoons lemon juice\n1½ teaspoons vanilla\n3 eggs\nwhipped cream\nnutmeg\n\nMix together the crushed graham crackers, melted butter, brown sugar and cinnamon.  Firmly press on the bottom and sides of a 9-inch springform pan.  Put in refrigerator until ready to use.  Mix on medium-low speed the cream cheese with the sugar until smooth and soft.  Add the lemon juice, vanilla, and eggs.  Mix well.  Pour into the prepared cust and bake in a 325 degrees F. oven for about 45 minutes.  Turn off the heat and leave in the oven until cool.  Serve topped with whipped cream and sprinkled with nutmeg.\n\nYield:  10 servings.",
     "occasions": [
       "Everyday"
-    ]
+    ],
+    "image": "assets/recipes/generated/archive-restaurant-cheesecake.webp",
+    "imageType": "generated",
+    "imageAlt": "AI-generated food illustration: slice of plain baked cream cheesecake on a graham cracker crust, a little whipped cream and light nutmeg dusting",
+    "imageWidth": 1024,
+    "imageHeight": 768,
+    "imageGeneration": {
+      "model": "SG161222/RealVisXL_V5.0",
+      "modelRevision": "ac93e0dda1f6d448cae19bbfab8c5e720a5e48bc",
+      "seed": 1887411654,
+      "recipeSha256": "9fb41036f9b49b7a670a0ac3130562b161b28f74ccdb1f02e01f38fa8d7a3d34",
+      "reviewed": true
+    }
   },
   {
     "id": "archive-strawberry-turnover",
@@ -521,7 +905,19 @@
     "archiveText": "¼ cup sugar\n1½ tablespoons cornstarch\n2 cups sliced fresh strawberries\nPastry for 10-inch One-crust Pie\nFrosty Glaze\n\nIn saucepan combine sugar, cornstarch and strawberries.  Cook over medium heat, stirring constantly, until mixture thickens.  Cool.  Heat oven to 425 degrees F.  Prepare pastry as directed except – place pastry circle on ungreased baking sheet so that one half of circle is centered on sheet.  Spread filling over centered half of circle; fold pastry over filling.  Seal edges; turn up ½ inch of edge and flute.  Cut slits in top.  Bake 35 minutes.  While warm, frost with Frosty Glaze.  Serve warm, cut into wedges.\n\nFrosty Glaze:\nBlend ½ cup confectioners’ sugar, 1 tablespoon soft butter and 1 tablespoon light cream.\n\nYield:  6 servings",
     "occasions": [
       "Everyday"
-    ]
+    ],
+    "image": "assets/recipes/generated/archive-strawberry-turnover.webp",
+    "imageType": "generated",
+    "imageAlt": "AI-generated food illustration: large half-moon strawberry pastry turnover cut into wedges, flaky browned crust, red strawberry filling and thin white glaze",
+    "imageWidth": 1024,
+    "imageHeight": 768,
+    "imageGeneration": {
+      "model": "SG161222/RealVisXL_V5.0",
+      "modelRevision": "ac93e0dda1f6d448cae19bbfab8c5e720a5e48bc",
+      "seed": 4138881668,
+      "recipeSha256": "47f024bbcd4fbc977fc0a4453c7ee148a91d266100abde4ab0cbb90437d9c1fc",
+      "reviewed": true
+    }
   },
   {
     "id": "archive-vanilla-ice-cream-custard-base",
@@ -533,7 +929,19 @@
     "occasions": [
       "Summer cookout",
       "Everyday"
-    ]
+    ],
+    "image": "assets/recipes/generated/archive-vanilla-ice-cream-custard-base.webp",
+    "imageType": "generated",
+    "imageAlt": "AI-generated food illustration: two scoops of creamy pale yellow vanilla custard ice cream in a small ceramic bowl, smooth rich texture",
+    "imageWidth": 1024,
+    "imageHeight": 768,
+    "imageGeneration": {
+      "model": "SG161222/RealVisXL_V5.0",
+      "modelRevision": "ac93e0dda1f6d448cae19bbfab8c5e720a5e48bc",
+      "seed": 3296588995,
+      "recipeSha256": "1b87e69267124affbe075777b076e630ba5b2eb3c4a0808920f6fe91d6c80d9e",
+      "reviewed": true
+    }
   },
   {
     "id": "archive-fluffy-white-frosting",
@@ -546,7 +954,19 @@
       "Christmas",
       "Easter",
       "Everyday"
-    ]
+    ],
+    "image": "assets/recipes/generated/archive-fluffy-white-frosting.webp",
+    "imageType": "generated",
+    "imageAlt": "AI-generated food illustration: bowl of glossy pure white fluffy frosting with tall soft whipped peaks, light meringue-like texture, no cake",
+    "imageWidth": 1024,
+    "imageHeight": 768,
+    "imageGeneration": {
+      "model": "SG161222/RealVisXL_V5.0",
+      "modelRevision": "ac93e0dda1f6d448cae19bbfab8c5e720a5e48bc",
+      "seed": 3526991762,
+      "recipeSha256": "cca5e8a72402530edabadef9704452b6b7918526db8ddd4948455eefc57cda2b",
+      "reviewed": true
+    }
   },
   {
     "id": "archive-penuche-frosting",
@@ -558,7 +978,19 @@
     "occasions": [
       "Christmas",
       "Everyday"
-    ]
+    ],
+    "image": "assets/recipes/generated/archive-penuche-frosting.webp",
+    "imageType": "generated",
+    "imageAlt": "AI-generated food illustration: a mixing bowl filled only with light caramel penuche frosting, thick spreading swirls, no cupcake and no cake",
+    "imageWidth": 1024,
+    "imageHeight": 768,
+    "imageGeneration": {
+      "model": "SG161222/RealVisXL_V5.0",
+      "modelRevision": "ac93e0dda1f6d448cae19bbfab8c5e720a5e48bc",
+      "seed": 409438601,
+      "recipeSha256": "ca35db194d8d0be5b579518c9def30f8c0531ce853f07eac03dd0af2a6d133b8",
+      "reviewed": true
+    }
   },
   {
     "id": "archive-goulash",
@@ -569,7 +1001,19 @@
     "archiveText": "2 cups celery, chopped\n2 cups bell pepper, chopped\n2 large onions, chopped\n\nCook above ingredients in large skillet until tender.\n\nCook ¾ lb spaghetti, drain and add to cooked vegetables.\n\nAdd 2 cans tomatoes and 2 cans red kidney beans.  Salt and pepper to taste\n\nBrown 2 lbs ground beef in skillet and add to vegetable mixture.  Cook well.\n\nLayer ½ mixture into casserole dish.  Cover layer with slices of Longhorn cheese and partially cooked bacon strips.  Place under broiler until bacon is crisp.  Repeat another layer.  If you have too much, you may need to use 2 casseroles.  Makes 8 servings.",
     "occasions": [
       "Weeknight dinner"
-    ]
+    ],
+    "image": "assets/recipes/generated/archive-goulash.webp",
+    "imageType": "generated",
+    "imageAlt": "AI-generated food illustration: baked goulash casserole with spaghetti, ground beef, tomatoes, red kidney beans, celery and peppers, melted orange cheese and crisp bacon on top",
+    "imageWidth": 1024,
+    "imageHeight": 768,
+    "imageGeneration": {
+      "model": "SG161222/RealVisXL_V5.0",
+      "modelRevision": "ac93e0dda1f6d448cae19bbfab8c5e720a5e48bc",
+      "seed": 3217761608,
+      "recipeSha256": "26633d913088eeebc5c77ac711912c30204925f6de10ab8ae479b9093721713d",
+      "reviewed": true
+    }
   },
   {
     "id": "archive-grilled-lemon-soy-salmon",
@@ -580,7 +1024,19 @@
     "archiveText": "3 tablespoons dry white wine\n3 tablespoons fresh lemon juice\n1½ tablespoons low-sodium soy sauce\n½ teaspoon salt\n1½ teaspoons olive oil\n1 garlic glove, minced\n4 (6-ounce) salmon fillets (about 1 inch thick)\nCooking spray\nSliced green onions (optional)\n\nCombine the first 6 ingredients in a large zip-top plastic bag.  Add salmon to bag; seal.  Marinate in refrigerator 40 minutes, turning once.  Prepare grill.  Remove fish from bag, and reserve marinade.  Place fish on grill rack coated with cooking spray, skin side down, grill 5 minutes.  Brush fish with reserved marinade; discard remaining marinade.  Lightly coat fish with cooking spray.  Turn fish over; grill 3 minutes or until fish flakes easily when tested with a fork.  Garnish with onions, if desired.  Yield 4 servings.",
     "occasions": [
       "Summer cookout"
-    ]
+    ],
+    "image": "assets/recipes/generated/archive-grilled-lemon-soy-salmon.webp",
+    "imageType": "generated",
+    "imageAlt": "AI-generated food illustration: grilled salmon fillet with caramelized grill marks and a light lemon soy glaze, tender pink-orange center",
+    "imageWidth": 1024,
+    "imageHeight": 768,
+    "imageGeneration": {
+      "model": "SG161222/RealVisXL_V5.0",
+      "modelRevision": "ac93e0dda1f6d448cae19bbfab8c5e720a5e48bc",
+      "seed": 4083907026,
+      "recipeSha256": "6a00cf96985d0c7f5f2bdf26ee4fa729f75039d7a73595195a274f5295824bf7",
+      "reviewed": true
+    }
   },
   {
     "id": "archive-maple-glazed-salmon",
@@ -591,7 +1047,19 @@
     "archiveText": "2 teaspoons paprika\n1 teaspoon chili powder\n1 teaspoon ground ancho chile powder\n½ teaspoon ground cumin\n½ teaspoon brown sugar\n1 teaspoon sea salt\n4 (6 oz) Salmon fillets\nCooking spray\n1 teaspoon maple syrup\n\nPrepare grill, heating to medium (4-5 second hand test).  Combine first 5 ingredients.  Sprinkle fish with sea salt, rub with paprika mixture.  Place fish on grill rack coated with cooking spray, grill 7 minutes.  Drizzle fish with syrup, grill 1 minute or until fish flakes easily when tested with a fork.",
     "occasions": [
       "Summer cookout"
-    ]
+    ],
+    "image": "assets/recipes/generated/archive-maple-glazed-salmon.webp",
+    "imageType": "generated",
+    "imageAlt": "AI-generated food illustration: grilled salmon fillet with dark paprika spice crust and thin glossy maple glaze, pink-orange fish under the browned surface",
+    "imageWidth": 1024,
+    "imageHeight": 768,
+    "imageGeneration": {
+      "model": "SG161222/RealVisXL_V5.0",
+      "modelRevision": "ac93e0dda1f6d448cae19bbfab8c5e720a5e48bc",
+      "seed": 2695833068,
+      "recipeSha256": "1f6fb88586e594fff1a1a0f6f64663a3ad81a85fd6b83487382d6af7d5f9b800",
+      "reviewed": true
+    }
   },
   {
     "id": "archive-polish-cabbage-rolls",
@@ -603,7 +1071,19 @@
     "occasions": [
       "Christmas",
       "Easter"
-    ]
+    ],
+    "image": "assets/recipes/generated/archive-polish-cabbage-rolls.webp",
+    "imageType": "generated",
+    "imageAlt": "AI-generated food illustration: soft green cabbage rolls stuffed with ground beef and rice, simmered in red tomato sauce, two rolls with one cut open",
+    "imageWidth": 1024,
+    "imageHeight": 768,
+    "imageGeneration": {
+      "model": "SG161222/RealVisXL_V5.0",
+      "modelRevision": "ac93e0dda1f6d448cae19bbfab8c5e720a5e48bc",
+      "seed": 2867745390,
+      "recipeSha256": "b049d1a9c62e302e87d536f8ce29285e245ebbf2d098e9cdec6bfe32157d26c2",
+      "reviewed": true
+    }
   },
   {
     "id": "archive-pulled-pork-bbq-burrito",
@@ -615,7 +1095,19 @@
     "occasions": [
       "Summer cookout",
       "Game day"
-    ]
+    ],
+    "image": "assets/recipes/generated/archive-pulled-pork-bbq-burrito.webp",
+    "imageType": "generated",
+    "imageAlt": "AI-generated food illustration: folded flour tortilla burrito cut in half, filled with shredded barbecue pork, thin red onion and sour cream, reddish chili sauce on top",
+    "imageWidth": 1024,
+    "imageHeight": 768,
+    "imageGeneration": {
+      "model": "SG161222/RealVisXL_V5.0",
+      "modelRevision": "ac93e0dda1f6d448cae19bbfab8c5e720a5e48bc",
+      "seed": 844287702,
+      "recipeSha256": "b8eeaed7b2e96b085acb45a4d517a9876998e628d96f2eefad3de9c22fa16920",
+      "reviewed": true
+    }
   },
   {
     "id": "archive-salmon-patties",
@@ -626,7 +1118,19 @@
     "archiveText": "1 lb can salmon, flaked (2 cups)\n1 egg, slightly beaten\n2 tablespoons onion, finely grated\n2 tablespoons flour\n2 tablespoons lemon juice\n¼ teaspoon salt\n⅛ teaspoon pepper\n2 tablespoon parsley, chopped\n1 teaspoon Worcestershire sauce\n¼ cup packaged fine bread crumbs or 1 cup cold mashed potatoes\n3 tablespoons butter or margarine\nAddition fine bread crumbs\n\nCombine all ingredients except butter and extra bread crumbs.  Mix with fork until blended.  Shape into 9 patties.  Melt butter in skillet.  Dip patties in additional bread crumbs and brown in skillet.  May serve with chili sauce or catsup.",
     "occasions": [
       "Weeknight dinner"
-    ]
+    ],
+    "image": "assets/recipes/generated/archive-salmon-patties.webp",
+    "imageType": "generated",
+    "imageAlt": "AI-generated food illustration: pan-browned salmon patties with golden bread crumb crust, round flattened cakes with pink salmon flakes and parsley visible inside",
+    "imageWidth": 1024,
+    "imageHeight": 768,
+    "imageGeneration": {
+      "model": "SG161222/RealVisXL_V5.0",
+      "modelRevision": "ac93e0dda1f6d448cae19bbfab8c5e720a5e48bc",
+      "seed": 3661183677,
+      "recipeSha256": "5b8c163d41590908c6a4e8f052eb7fcb6b3cf331276bc04c30da633217683d8d",
+      "reviewed": true
+    }
   },
   {
     "id": "archive-sea-scallops-with-vermouth",
@@ -648,7 +1152,19 @@
     "archiveText": "2 teaspoons olive oil\n28 large shrimp, peeled and deveined (about 1½ pounds)\n3 garlic cloves, minced\n1/3 cup Sauvignon Blanc or other dry white wine\n½ teaspoon salt\n¼ teaspoon freshly ground black pepper\n¼ cup chopped fresh flat-leaf parsley\n1 tablespoon fresh lemon juice\n\nHeat oil in a large skillet over medium-high heat.  Add shrimp, sauté 1 minute.  Add garlic, sauté 1 minute.  Stir in wine, salt, and pepper, bring mixture to boil.  Reduce heat to medium, cook 30 seconds.  Add parsley and juice, toss well to coat.  Cook 1 minute or until shrimp are done.  Yield:  4 servings.",
     "occasions": [
       "Weeknight dinner"
-    ]
+    ],
+    "image": "assets/recipes/generated/archive-shrimp-scampi.webp",
+    "imageType": "generated",
+    "imageAlt": "AI-generated food illustration: large peeled shrimp in a light garlic white wine lemon sauce with chopped flat-leaf parsley, served without pasta",
+    "imageWidth": 1024,
+    "imageHeight": 768,
+    "imageGeneration": {
+      "model": "SG161222/RealVisXL_V5.0",
+      "modelRevision": "ac93e0dda1f6d448cae19bbfab8c5e720a5e48bc",
+      "seed": 3205303584,
+      "recipeSha256": "dc67ce8fe311a392dbc05c12d411130d8fc9611d37a5449a52475d2a23ff9cb7",
+      "reviewed": true
+    }
   },
   {
     "id": "archive-sloppy-joes",
@@ -661,7 +1177,19 @@
       "Summer cookout",
       "Game day",
       "Weeknight dinner"
-    ]
+    ],
+    "image": "assets/recipes/generated/archive-sloppy-joes.webp",
+    "imageType": "generated",
+    "imageAlt": "AI-generated food illustration: open-faced soft buns topped with loose ground beef in thick red tomato barbecue-style sauce with chopped onion and green pepper",
+    "imageWidth": 1024,
+    "imageHeight": 768,
+    "imageGeneration": {
+      "model": "SG161222/RealVisXL_V5.0",
+      "modelRevision": "ac93e0dda1f6d448cae19bbfab8c5e720a5e48bc",
+      "seed": 2976192732,
+      "recipeSha256": "e2240567bc25d8913d479316029a04855cd37b77c27e6749048cc8402a841622",
+      "reviewed": true
+    }
   },
   {
     "id": "archive-slow-cook-pork-roast",
@@ -685,7 +1213,19 @@
     "archiveText": "3 tablespoons dark brown sugar\n1 tablespoon low-sodium soy sauce\n4 teaspoons Chinese-style hot mustard\n1 teaspoon rice vinegar\n4 (6 ounce) salmon fillets (about 1 inch thick)\nCooking spray\n¼ teaspoon salt\n¼ teaspoon pepper\n\nPreheat oven to 425 degrees F.  Combine first 4 ingredients in a saucepan; bring to boil.  Remove from heat.  Place fish on a foil-lined jelly roll pan coated with cooking spray; sprinkle with salt and pepper.  Bake at 425 degrees F. for 12 minutes.  Remove from oven.  Preheat broiler.  Brush sugar mixture evenly over salmon, broil 3 inches from heat 3 minutes or until fish flakes easily when tested with a fork.  Yield:  4 servings.\n\nServing Suggestion:  Baked Sweet Potatoes go nicely as a side dish.",
     "occasions": [
       "Summer cookout"
-    ]
+    ],
+    "image": "assets/recipes/generated/archive-sweet-spicy-glazed-salmon.webp",
+    "imageType": "generated",
+    "imageAlt": "AI-generated food illustration: broiled salmon fillet with shiny dark brown sweet spicy mustard-soy glaze, caramelized top and moist pink-orange fish",
+    "imageWidth": 1024,
+    "imageHeight": 768,
+    "imageGeneration": {
+      "model": "SG161222/RealVisXL_V5.0",
+      "modelRevision": "ac93e0dda1f6d448cae19bbfab8c5e720a5e48bc",
+      "seed": 1002984138,
+      "recipeSha256": "6f268ae1439b7c05d06d40f26ca16a11a53ce7e2efddf5a1276d2b415d845751",
+      "reviewed": true
+    }
   },
   {
     "id": "archive-taco-eggs",
@@ -707,7 +1247,19 @@
     "archiveText": "¾ lb linguini\n¼ cup extra-virgin olive oil, 4 turns of the pan, plus some for drizzling\n3 slices pancetta or bacon, chopped\n1 small onion, chopped\n16 crimini mushrooms or button mushrooms, chopped\n1 pound veal scaloppini, cut into 1-inch strips\nSalt and freshly ground black pepper\n2 cloves garlic, smashed\n1 cup dry white wine\n16 pitted, large green olives, coarsely chopped\nA handful chopped flat-leaf Italian parsley\n1 tablespoon butter, cut into pieces\n⅓ cup grated Parminiano-Reggiano or Romano, a couple of handfuls\n\nPlace pasta in water on to boil and cook linguini 8 minutes, to al dente in salted water.  Drain and reserve.  Keep warm.\n\nPreheat a large, heavy skillet over medium to medium high heat.  Add 1 turn of the pan or 1 tablespoon extra virgin olive oil and the pancetta or bacon.  Cook pancetta or bacon 1 to 2 minutes alone, then add onions and cook another 2 or 3 minutes.  Add mushrooms to the pan and cook together with the onions 3 to 5 minutes.\n\nSeason veal strips with salt and pepper.  In a second skillet preheated over medium high heat add 1½ turns of extra-virgin olive oil and 1 clove smashed garlic.  Quick-fry half the veal searing each side of the strips 1 to 2 minutes.  Transfer cooked veal strips and garlic to a plate and repeat.  Add all the cooked strips and garlic to the onions and mushrooms then add wine to the pan and lift up all of the drippings.  Cook wine down to evaporate the alcohol about 2 to 3 minutes.  Stir olives and parsley into veal and mushrooms.  Serve portions of veal, mushrooms, and green olives on a bed of hot linguini tossed with a drizzle of extra-virgin olive oil, butter and grated cheese.",
     "occasions": [
       "Weeknight dinner"
-    ]
+    ],
+    "image": "assets/recipes/generated/archive-veal-scaloppini-with-wine-mushroom-and-green-olive.webp",
+    "imageType": "generated",
+    "imageAlt": "AI-generated food illustration: thin strips of browned veal with mushrooms and sliced green olives over linguini, light white wine sauce and grated cheese",
+    "imageWidth": 1024,
+    "imageHeight": 768,
+    "imageGeneration": {
+      "model": "SG161222/RealVisXL_V5.0",
+      "modelRevision": "ac93e0dda1f6d448cae19bbfab8c5e720a5e48bc",
+      "seed": 3035854871,
+      "recipeSha256": "1967ff5f3292bce631355359dda217572d3443c32a65efd67993f49c3125b57c",
+      "reviewed": true
+    }
   },
   {
     "id": "archive-warm-chicken-and-asparagus-salad",
@@ -718,7 +1270,19 @@
     "archiveText": "12 baby red potatoes, cut in half\n6 boneless, skinless half chicken breasts\n½ teaspoon freshly ground black pepper\n½ teaspoon salt or to taste\n¼ cup white wine\n1 tablespoon minced fresh basil\n1 tablespoon minced fresh parsley\n1 bunch fresh asparagus\n2 cups mixed greens\n\nLemon Dill Vinaigrette\n1 large shallot, minced\n2 cloves garlic, minced\n2 tablespoons freshly squeezed lemon juice\n3 tablespoons balsamic vinegar\n3 tablespoons rice vinegar\n¼ cup olive oil\n2 tablespoons white wine\n2 tablespoons chopped fresh dill weed\n¼ teaspoon salt or to taste\n\n6 radishes, cut into rosettes\n\nPreheat oven to 325 degrees F.\n\nSteam the potatoes by putting them in a large pot filled with about 2 inches of boiling water.  Cover the pot and steam the potatoes until tender, approximately 30 minutes.  Drain and transfer the potatoes to a large bowl.\n\nPut the chicken into a baking dish, season with salt and pepper, and add the wine, basil, and parsley.  Bake for 30 minutes.  Make 2 diagonal slices across each chicken breast, creating 3 pieces of chicken per breast.\n\nMeanwhile, cut 2 inches off the bottom of each asparagus stalk and blanch stalks in a pot of boiling water, just until they are tender, about 2 minutes.  Lay the asparagus on a platter and let them cool at room temperature.  When they are cool, cut lengthwise down the center of each stalk.\n\nWhisk together thoroughly all the dressing ingredients in a large bowl.\n\nArrange some mixed greens (about 1/3 cup) on each of 6 plates and lay 6 or 7 of the cut asparagus stalks on top of the lettuce, spaced apart, with the tips pointing outward, creating a “fan.”  Lay 3 pieces of chicken between the “fanned” asparagus stalks.\n\nPour half of the dressing over the potatoes and mix gently with a spoon so they are completely coated with the dressing.  Place 4 potatoes in the center of each asparagus arrangement and drizzle 1 tablespoon of the remaining dressing over the top.  Garnish each plate with a radish rosette.",
     "occasions": [
       "Weeknight dinner"
-    ]
+    ],
+    "image": "assets/recipes/generated/archive-warm-chicken-and-asparagus-salad.webp",
+    "imageType": "generated",
+    "imageAlt": "AI-generated food illustration: sliced cooked chicken breast over fanned green asparagus and mixed lettuce, halved red potatoes, lemon dill dressing and radish rosette",
+    "imageWidth": 1024,
+    "imageHeight": 768,
+    "imageGeneration": {
+      "model": "SG161222/RealVisXL_V5.0",
+      "modelRevision": "ac93e0dda1f6d448cae19bbfab8c5e720a5e48bc",
+      "seed": 468338399,
+      "recipeSha256": "bac0882f03d700622cbb6020c554fe42fe963fe1b622085f3db876cd9735daf0",
+      "reviewed": true
+    }
   },
   {
     "id": "archive-barbecued-sauerkraut",
@@ -730,7 +1294,19 @@
     "occasions": [
       "Weeknight dinner",
       "Everyday"
-    ]
+    ],
+    "image": "assets/recipes/generated/archive-barbecued-sauerkraut.webp",
+    "imageType": "generated",
+    "imageAlt": "AI-generated food illustration: baked casserole of ground beef and sauerkraut in a rich reddish brown sweet tomato sauce, visible tender cabbage strands",
+    "imageWidth": 1024,
+    "imageHeight": 768,
+    "imageGeneration": {
+      "model": "SG161222/RealVisXL_V5.0",
+      "modelRevision": "ac93e0dda1f6d448cae19bbfab8c5e720a5e48bc",
+      "seed": 2631956730,
+      "recipeSha256": "e8b49816d6136cd448a7583e7a68cc0cafd9713ed8f5db6dd0842cb80402342e",
+      "reviewed": true
+    }
   },
   {
     "id": "archive-fun-fruit-dip",
@@ -742,7 +1318,19 @@
     "occasions": [
       "Summer cookout",
       "Potluck"
-    ]
+    ],
+    "image": "assets/recipes/generated/archive-fun-fruit-dip.webp",
+    "imageType": "generated",
+    "imageAlt": "AI-generated food illustration: bowl of smooth fluffy white marshmallow cream cheese fruit dip, creamy swirled surface, no chocolate or savory garnish",
+    "imageWidth": 1024,
+    "imageHeight": 768,
+    "imageGeneration": {
+      "model": "SG161222/RealVisXL_V5.0",
+      "modelRevision": "ac93e0dda1f6d448cae19bbfab8c5e720a5e48bc",
+      "seed": 3071583940,
+      "recipeSha256": "e780e6194863f248ba92d3f4cdd5caa363bd47e2b7822c476ba43c8729a8f3ac",
+      "reviewed": true
+    }
   },
   {
     "id": "archive-spicy-fruit-salsa",
@@ -755,7 +1343,19 @@
       "Summer cookout",
       "Game day",
       "Potluck"
-    ]
+    ],
+    "image": "assets/recipes/generated/archive-spicy-fruit-salsa.webp",
+    "imageType": "generated",
+    "imageAlt": "AI-generated food illustration: finely chopped papaya mango pineapple salsa with red onion, green cilantro and tiny jalapeno pieces, fresh bright yellow-orange cubes",
+    "imageWidth": 1024,
+    "imageHeight": 768,
+    "imageGeneration": {
+      "model": "SG161222/RealVisXL_V5.0",
+      "modelRevision": "ac93e0dda1f6d448cae19bbfab8c5e720a5e48bc",
+      "seed": 434107717,
+      "recipeSha256": "cfe6cb63485ecad119c09e66fe80a091dde70a6b83189824f34b3addac49a65d",
+      "reviewed": true
+    }
   },
   {
     "id": "archive-baked-macaroni-and-cheese",
@@ -767,7 +1367,19 @@
     "occasions": [
       "Weeknight dinner",
       "Potluck"
-    ]
+    ],
+    "image": "assets/recipes/generated/archive-baked-macaroni-and-cheese.webp",
+    "imageType": "generated",
+    "imageAlt": "AI-generated food illustration: baked elbow macaroni and cheese with creamy sharp cheddar sauce, golden crisp panko bread crumb topping in a baking dish",
+    "imageWidth": 1024,
+    "imageHeight": 768,
+    "imageGeneration": {
+      "model": "SG161222/RealVisXL_V5.0",
+      "modelRevision": "ac93e0dda1f6d448cae19bbfab8c5e720a5e48bc",
+      "seed": 2569567426,
+      "recipeSha256": "301ab7436b00ca10661da210b720fc1fa03f081c766ecd0744e7a12ecf294b99",
+      "reviewed": true
+    }
   },
   {
     "id": "archive-cheese-grits",
@@ -778,7 +1390,19 @@
     "archiveText": "Beat and set aside 3 eggs, 2 teaspoons Lowry’s Seasoning Salt, 2 teaspoons salt, 2 teaspoons Tabasco and 1 teaspoon paprika.  Cook 1½ cups grits in 6 cups boiling water.  Add 1 lb. sharp cheddar cheese and 1½ sticks butter or margarine.  Add egg mixture.  Bake in buttered casserole dish at 250 degrees F for 1 hour or until a knife inserted into the center comes out clean.  Serves 12 as a potato substitute.",
     "occasions": [
       "Breakfast or brunch"
-    ]
+    ],
+    "image": "assets/recipes/generated/archive-cheese-grits.webp",
+    "imageType": "generated",
+    "imageAlt": "AI-generated food illustration: slice of baked cheese grits casserole, smooth creamy yellow cornmeal texture with cheddar and a lightly browned top, no whole corn kernels",
+    "imageWidth": 1024,
+    "imageHeight": 768,
+    "imageGeneration": {
+      "model": "SG161222/RealVisXL_V5.0",
+      "modelRevision": "ac93e0dda1f6d448cae19bbfab8c5e720a5e48bc",
+      "seed": 1296105115,
+      "recipeSha256": "b14f1a2eed0247c2852b14abd7f2a400a63466f877e258e6676b8cdb57623b42",
+      "reviewed": true
+    }
   },
   {
     "id": "archive-cheese-potatoes",
@@ -790,7 +1414,19 @@
     "occasions": [
       "Weeknight dinner",
       "Potluck"
-    ]
+    ],
+    "image": "assets/recipes/generated/archive-cheese-potatoes.webp",
+    "imageType": "generated",
+    "imageAlt": "AI-generated food illustration: creamy cheesy hash brown potato casserole topped with crisp golden cornflake crumbs, browned edges, a square serving",
+    "imageWidth": 1024,
+    "imageHeight": 768,
+    "imageGeneration": {
+      "model": "SG161222/RealVisXL_V5.0",
+      "modelRevision": "ac93e0dda1f6d448cae19bbfab8c5e720a5e48bc",
+      "seed": 2920230109,
+      "recipeSha256": "8c9177e1dbeba6a8a2c4ced6d4581ba6af68509213dbf881372bd7ad11499061",
+      "reviewed": true
+    }
   },
   {
     "id": "archive-corn-sausage-stuffing",
@@ -802,7 +1438,19 @@
     "occasions": [
       "Thanksgiving",
       "Christmas"
-    ]
+    ],
+    "image": "assets/recipes/generated/archive-corn-sausage-stuffing.webp",
+    "imageType": "generated",
+    "imageAlt": "AI-generated food illustration: baked bread cube stuffing with browned sausage, cream-style corn and chopped onion, golden crisp top and tender interior",
+    "imageWidth": 1024,
+    "imageHeight": 768,
+    "imageGeneration": {
+      "model": "SG161222/RealVisXL_V5.0",
+      "modelRevision": "ac93e0dda1f6d448cae19bbfab8c5e720a5e48bc",
+      "seed": 1708800287,
+      "recipeSha256": "c002fd5629d4af6caab114e7b9da20275664ce3c6119377b4d0d7b794a64c70e",
+      "reviewed": true
+    }
   },
   {
     "id": "archive-cranberry-salad",
@@ -814,7 +1462,19 @@
     "occasions": [
       "Thanksgiving",
       "Christmas"
-    ]
+    ],
+    "image": "assets/recipes/generated/archive-cranberry-salad.webp",
+    "imageType": "generated",
+    "imageAlt": "AI-generated food illustration: fluffy pink cranberry salad with finely chopped cranberries, crushed pineapple, walnuts and white miniature marshmallows in a bowl",
+    "imageWidth": 1024,
+    "imageHeight": 768,
+    "imageGeneration": {
+      "model": "SG161222/RealVisXL_V5.0",
+      "modelRevision": "ac93e0dda1f6d448cae19bbfab8c5e720a5e48bc",
+      "seed": 1158397996,
+      "recipeSha256": "470ddcf04049a592c2562070aa81325c9c66fac789d8d2ce2f9c9662712e0e0c",
+      "reviewed": true
+    }
   },
   {
     "id": "archive-cranberry-wobbler",
@@ -826,7 +1486,19 @@
     "occasions": [
       "Thanksgiving",
       "Christmas"
-    ]
+    ],
+    "image": "assets/recipes/generated/archive-cranberry-wobbler.webp",
+    "imageType": "generated",
+    "imageAlt": "AI-generated food illustration: unmolded orange-red gelatin ring containing cranberry pieces, orange segments and chopped walnuts, glossy translucent molded dessert",
+    "imageWidth": 1024,
+    "imageHeight": 768,
+    "imageGeneration": {
+      "model": "SG161222/RealVisXL_V5.0",
+      "modelRevision": "ac93e0dda1f6d448cae19bbfab8c5e720a5e48bc",
+      "seed": 2525746383,
+      "recipeSha256": "ff833586023eda2e158d78a5ecdc5b8da56e093ae53fd6e2c6d187f4caeb419a",
+      "reviewed": true
+    }
   },
   {
     "id": "archive-crunchy-cauliflower-salad",
@@ -838,7 +1510,19 @@
     "occasions": [
       "Summer cookout",
       "Potluck"
-    ]
+    ],
+    "image": "assets/recipes/generated/archive-crunchy-cauliflower-salad.webp",
+    "imageType": "generated",
+    "imageAlt": "AI-generated food illustration: raw cauliflower florets, radish slices, green onion and sliced water chestnuts coated in creamy white dressing with caraway seeds",
+    "imageWidth": 1024,
+    "imageHeight": 768,
+    "imageGeneration": {
+      "model": "SG161222/RealVisXL_V5.0",
+      "modelRevision": "ac93e0dda1f6d448cae19bbfab8c5e720a5e48bc",
+      "seed": 3503655497,
+      "recipeSha256": "309fd5a3ad7fe933927a45c4a35ac7220120bd05603a0440d3bb8cad92066a63",
+      "reviewed": true
+    }
   },
   {
     "id": "archive-fried-green-tomato-slices",
@@ -849,7 +1533,19 @@
     "archiveText": "This method is one of the best for frying green tomatoes.  The tomato insides are tender and yummy while the outsides are golden and crispy.\n\n6 medium green tomatoes, sliced ¼ inch thick\n½ cup all-purpose flour\n2 beaten eggs\n1 cup seasoned bread crumbs (Season with salt, pepper, parsley, chopped onion and dried oregano)\n\nDip tomato slices first in flour, then in egg and then in seasoned bread crumbs.\n\nCook slices in a small amount of oil in a large skillet over medium heat until lightly browned about 3 minutes on each side.  Tomatoes should be tender when pierced with a fork but not overdone.\n\nDrain on absorbent paper.  Serve warm with lemon wedges, if you want to add a little “zip.”",
     "occasions": [
       "Summer cookout"
-    ]
+    ],
+    "image": "assets/recipes/generated/archive-fried-green-tomato-slices.webp",
+    "imageType": "generated",
+    "imageAlt": "AI-generated food illustration: thick green tomato slices fried in crisp golden seasoned bread crumbs, one slice cut to reveal the tender green tomato center",
+    "imageWidth": 1024,
+    "imageHeight": 768,
+    "imageGeneration": {
+      "model": "SG161222/RealVisXL_V5.0",
+      "modelRevision": "ac93e0dda1f6d448cae19bbfab8c5e720a5e48bc",
+      "seed": 777465034,
+      "recipeSha256": "43837137a02d9d7e3051322a9fd731f11f9998247ff2469f9bf1cd2063f511a1",
+      "reviewed": true
+    }
   },
   {
     "id": "archive-garden-salad-with-honey-vinaigrette",
@@ -861,7 +1557,19 @@
     "occasions": [
       "Summer cookout",
       "Everyday"
-    ]
+    ],
+    "image": "assets/recipes/generated/archive-garden-salad-with-honey-vinaigrette.webp",
+    "imageType": "generated",
+    "imageAlt": "AI-generated food illustration: mixed green lettuce salad with halved red grape tomatoes, thin cucumber slices, shredded carrot and red onion, light honey vinaigrette",
+    "imageWidth": 1024,
+    "imageHeight": 768,
+    "imageGeneration": {
+      "model": "SG161222/RealVisXL_V5.0",
+      "modelRevision": "ac93e0dda1f6d448cae19bbfab8c5e720a5e48bc",
+      "seed": 2778478011,
+      "recipeSha256": "f99d97c832cdbd2df6e642ceba133b240c0e6e41a9b2e58211babdcde1867515",
+      "reviewed": true
+    }
   },
   {
     "id": "archive-german-sweet-slaw",
@@ -873,7 +1581,19 @@
     "occasions": [
       "Summer cookout",
       "Potluck"
-    ]
+    ],
+    "image": "assets/recipes/generated/archive-german-sweet-slaw.webp",
+    "imageType": "generated",
+    "imageAlt": "AI-generated food illustration: coarsely shredded pale cabbage slaw with small green pepper and onion pieces in a light clear vinegar dressing, no mayonnaise",
+    "imageWidth": 1024,
+    "imageHeight": 768,
+    "imageGeneration": {
+      "model": "SG161222/RealVisXL_V5.0",
+      "modelRevision": "ac93e0dda1f6d448cae19bbfab8c5e720a5e48bc",
+      "seed": 4137171138,
+      "recipeSha256": "2028453e3a4d08fc47ff03f87ec46ee32d088e3d433e81ae82496ccaebe6008a",
+      "reviewed": true
+    }
   },
   {
     "id": "archive-grilled-vegetable-salad-with-sweet-onion-vinaigrette",
@@ -884,7 +1604,19 @@
     "archiveText": "4 medium yellow squash\n3 medium zucchini\n2 medium eggplants (about ¾ pound each)\n2 red bell peppers, quartered and seeded\n2 pounds asparagus (32 spears), ends trimmed\n3 green tomatoes, cut into ¼-inch thick slices\n1 medium-sized sweet onion, cut into 1/3-inch thick slices\n¼ cup extra-virgin olive oil\n½ teaspoon salt\n½ teaspoon freshly ground black pepper\n\nPrepare grill.  Trim ends of yellow squash, zucchini, and eggplants.  Cut lengthwise, on the diagonal, into ½-inch thick slices.  Arrange all vegetables in a large baking pan and brush with oil.  Sprinkle with salt and pepper.  Grill vegetables until tender and grill marks appear, turning once, about 5 to 8 minutes.  Arrange vegetables on a platter; cover and keep warm while preparing Sweet Onion Vinaigrette with the grill onion slices.  To serve, spoon Sweet Onion Vinaigrette over vegetables.\n\nSweet Onion Vinaigrette\n\n¼ cup freshly squeezed lemon juice\n¼ cup white wine vinegar\n¼ cup minced fresh herbs: flat-leaf parsley, basil, dill or arugula\n3 tablespoons extra-virgin olive oil\n1 tablespoon Dijon mustard\n½ teaspoon sugar\n½ teaspoon salt\n½ teaspoon freshly ground black pepper\n3 garlic cloves\n1 medium-sized sweet onion, cut into ½-inch thick slices and grilled until tender\n\nCombine first 9 ingredients in a blender container; cover and process until pureed.  Pour into a bowl; cover and let stand at room temperature 1 hour for flavors to blend.  Chop grilled onion slices and stir into vinaigrette.  Serve at room temperature.",
     "occasions": [
       "Summer cookout"
-    ]
+    ],
+    "image": "assets/recipes/generated/archive-grilled-vegetable-salad-with-sweet-onion-vinaigrette.webp",
+    "imageType": "generated",
+    "imageAlt": "AI-generated food illustration: grilled yellow squash zucchini eggplant red peppers asparagus green tomatoes and onion, clear grill marks and light herb vinaigrette",
+    "imageWidth": 1024,
+    "imageHeight": 768,
+    "imageGeneration": {
+      "model": "SG161222/RealVisXL_V5.0",
+      "modelRevision": "ac93e0dda1f6d448cae19bbfab8c5e720a5e48bc",
+      "seed": 4194359244,
+      "recipeSha256": "5fb20f8a5e9e43f84d1bddb989e50e5bac3526ca9fed612fe3c826e7b86d4415",
+      "reviewed": true
+    }
   },
   {
     "id": "archive-horseradish-dill-devilled-eggs",
@@ -908,7 +1640,19 @@
     "occasions": [
       "Weeknight dinner",
       "Potluck"
-    ]
+    ],
+    "image": "assets/recipes/generated/archive-layered-macaroni-cheese.webp",
+    "imageType": "generated",
+    "imageAlt": "AI-generated food illustration: baked layered elbow macaroni and cheddar casserole, golden melted orange cheese top with a little paprika, no bread crumb topping",
+    "imageWidth": 1024,
+    "imageHeight": 768,
+    "imageGeneration": {
+      "model": "SG161222/RealVisXL_V5.0",
+      "modelRevision": "ac93e0dda1f6d448cae19bbfab8c5e720a5e48bc",
+      "seed": 2056722267,
+      "recipeSha256": "2eee6c0f5f1599aa95af4deb0f037c3b9e0a527a57433e4079b6d82590d32728",
+      "reviewed": true
+    }
   },
   {
     "id": "archive-les-oeufs-jeannette",
@@ -932,7 +1676,19 @@
     "occasions": [
       "Potluck",
       "Everyday"
-    ]
+    ],
+    "image": "assets/recipes/generated/archive-mandarin-orange-salad.webp",
+    "imageType": "generated",
+    "imageAlt": "AI-generated food illustration: orange gelatin mold with mandarin orange segments and pineapple pieces, shiny translucent orange surface, small creamy white topping alongside",
+    "imageWidth": 1024,
+    "imageHeight": 768,
+    "imageGeneration": {
+      "model": "SG161222/RealVisXL_V5.0",
+      "modelRevision": "ac93e0dda1f6d448cae19bbfab8c5e720a5e48bc",
+      "seed": 1319479129,
+      "recipeSha256": "c108587bd56454b9217644b4487507dbc22fd79dbf531245416483f11e77a6a0",
+      "reviewed": true
+    }
   },
   {
     "id": "archive-marinated-onion-rings",
@@ -956,7 +1712,19 @@
     "occasions": [
       "Summer cookout",
       "Potluck"
-    ]
+    ],
+    "image": "assets/recipes/generated/archive-marinated-vegetables.webp",
+    "imageType": "generated",
+    "imageAlt": "AI-generated food illustration: marinated raw cauliflower florets, green pepper rings, carrot strips, mushrooms, cherry tomatoes and small broccoli florets, clear vinaigrette",
+    "imageWidth": 1024,
+    "imageHeight": 768,
+    "imageGeneration": {
+      "model": "SG161222/RealVisXL_V5.0",
+      "modelRevision": "ac93e0dda1f6d448cae19bbfab8c5e720a5e48bc",
+      "seed": 3789909181,
+      "recipeSha256": "80f3effd91a0aeeaa2ed331da0857bdf1f7cf2a2d0c042a013c6b2e354cbb668",
+      "reviewed": true
+    }
   },
   {
     "id": "archive-next-day-mac-and-cheese-toast",
@@ -967,7 +1735,19 @@
     "archiveText": "Leftover baked macaroni and cheese, refrigerated overnight\n1 cup all-purpose flour\n1 teaspoon salt\n1 teaspoon pepper\n1 teaspoon cayenne\n1 egg beaten with 2 oz water\n1 cup of panko bread crumbs\nOil for deep frying, preheated to 375 degrees\n\nCut refrigerated macaroni and cheese into slices or bit size pieces.\n\nSeason flour with salt, pepper and cayenne.  Dredge each piece through the flour and gently tap off excess.  Dip in the egg wash and then coat with the bread crumbs.  All them to rest for 5 minutes so the crust can set.  Very carefully drop into oil and fry until golden brown.  Remove to a baking sheet fitted with a rack and rest for 2 minutes before serving.",
     "occasions": [
       "Weeknight dinner"
-    ]
+    ],
+    "image": "assets/recipes/generated/archive-next-day-mac-and-cheese-toast.webp",
+    "imageType": "generated",
+    "imageAlt": "AI-generated food illustration: deep-fried macaroni and cheese bites, rectangular pieces in golden panko crust, one cut open showing elbow pasta and melted cheddar",
+    "imageWidth": 1024,
+    "imageHeight": 768,
+    "imageGeneration": {
+      "model": "SG161222/RealVisXL_V5.0",
+      "modelRevision": "ac93e0dda1f6d448cae19bbfab8c5e720a5e48bc",
+      "seed": 1603372918,
+      "recipeSha256": "99524094fb2e4c12e76ac6aa5b1d90bec0ff198359fa690af08c0867cc768953",
+      "reviewed": true
+    }
   },
   {
     "id": "archive-pan-roasted-vegetables",
@@ -979,7 +1759,19 @@
     "occasions": [
       "Weeknight dinner",
       "Everyday"
-    ]
+    ],
+    "image": "assets/recipes/generated/archive-pan-roasted-vegetables.webp",
+    "imageType": "generated",
+    "imageAlt": "AI-generated food illustration: mixed pan-roasted vegetables lightly glazed with balsamic vinegar, tender browned edges, no cream sauce",
+    "imageWidth": 1024,
+    "imageHeight": 768,
+    "imageGeneration": {
+      "model": "SG161222/RealVisXL_V5.0",
+      "modelRevision": "ac93e0dda1f6d448cae19bbfab8c5e720a5e48bc",
+      "seed": 4100378426,
+      "recipeSha256": "47fa725ca47957bcefd4894a7389bc1c6a5e5ad9dddf9b6d490ca876daf5ea83",
+      "reviewed": true
+    }
   },
   {
     "id": "archive-pasta-salad",
@@ -1003,7 +1795,19 @@
     "occasions": [
       "Potluck",
       "Everyday"
-    ]
+    ],
+    "image": "assets/recipes/generated/archive-pineapple-beets.webp",
+    "imageType": "generated",
+    "imageAlt": "AI-generated food illustration: sliced deep red cooked beets and small golden pineapple pieces in a glossy reddish sweet sauce, served in a bowl",
+    "imageWidth": 1024,
+    "imageHeight": 768,
+    "imageGeneration": {
+      "model": "SG161222/RealVisXL_V5.0",
+      "modelRevision": "ac93e0dda1f6d448cae19bbfab8c5e720a5e48bc",
+      "seed": 991314085,
+      "recipeSha256": "7a0777a24fa47988f6fcb7da0beae49ba585a9c2268aa04aea27423b6caa5121",
+      "reviewed": true
+    }
   },
   {
     "id": "archive-spinach-salad",
@@ -1014,7 +1818,19 @@
     "archiveText": "Salad:\n3 hard cooked eggs\n1 pkg. fresh spinach\n1 #2 can bean sprouts\n8 slices fried bacon\n\nDressing:\n1 cup salad oil\n½ cup catsup\n1 tablespoon Worcestershire Sauce\n1 onion, grated\n¾ cup sugar\n¼ cup vinegar\ndash of salt\n\nPrepare dressing in advance and chill.  Pour over salad just before serving.",
     "occasions": [
       "Everyday"
-    ]
+    ],
+    "image": "assets/recipes/generated/archive-spinach-salad.webp",
+    "imageType": "generated",
+    "imageAlt": "AI-generated food illustration: fresh spinach salad with hard-boiled egg slices, bean sprouts and crisp bacon, light reddish sweet tomato-vinegar dressing",
+    "imageWidth": 1024,
+    "imageHeight": 768,
+    "imageGeneration": {
+      "model": "SG161222/RealVisXL_V5.0",
+      "modelRevision": "ac93e0dda1f6d448cae19bbfab8c5e720a5e48bc",
+      "seed": 3987874404,
+      "recipeSha256": "e3dc6d9d405af9c5e72adb0775e95e28b57e563fae54a1e173f8a661d0b1ef3a",
+      "reviewed": true
+    }
   },
   {
     "id": "archive-brunswick-stew",
@@ -1026,7 +1842,19 @@
     "occasions": [
       "Weeknight dinner",
       "Potluck"
-    ]
+    ],
+    "image": "assets/recipes/generated/archive-brunswick-stew.webp",
+    "imageType": "generated",
+    "imageAlt": "AI-generated food illustration: thick tomato-based pork stew with shredded pork, corn kernels, okra, green beans, black-eyed peas and chopped peppers",
+    "imageWidth": 1024,
+    "imageHeight": 768,
+    "imageGeneration": {
+      "model": "SG161222/RealVisXL_V5.0",
+      "modelRevision": "ac93e0dda1f6d448cae19bbfab8c5e720a5e48bc",
+      "seed": 2575582764,
+      "recipeSha256": "a51d1bd0dbd6b6cac5f8469fce50983ed285d876e0add35d770de607e33cf377",
+      "reviewed": true
+    }
   },
   {
     "id": "archive-chili",
@@ -1039,7 +1867,19 @@
       "Game day",
       "Weeknight dinner",
       "Potluck"
-    ]
+    ],
+    "image": "assets/recipes/generated/archive-chili.webp",
+    "imageType": "generated",
+    "imageAlt": "AI-generated food illustration: hearty thick dark red chili with ground beef and pork, kidney beans, garbanzo beans, black beans, mushrooms and sliced black olives",
+    "imageWidth": 1024,
+    "imageHeight": 768,
+    "imageGeneration": {
+      "model": "SG161222/RealVisXL_V5.0",
+      "modelRevision": "ac93e0dda1f6d448cae19bbfab8c5e720a5e48bc",
+      "seed": 2058985704,
+      "recipeSha256": "ca70c186dadf4a9f3f071cc221ca3c2be29a279f4d054fbd735d00cf1fc91cfd",
+      "reviewed": true
+    }
   },
   {
     "id": "archive-mexican-taco-soup",
@@ -1052,7 +1892,19 @@
       "Game day",
       "Weeknight dinner",
       "Potluck"
-    ]
+    ],
+    "image": "assets/recipes/generated/archive-mexican-taco-soup.webp",
+    "imageType": "generated",
+    "imageAlt": "AI-generated food illustration: chunky red taco soup with ground beef, pinto beans, white beans, kidney beans and tomatoes, crushed tortilla chips and grated cheddar",
+    "imageWidth": 1024,
+    "imageHeight": 768,
+    "imageGeneration": {
+      "model": "SG161222/RealVisXL_V5.0",
+      "modelRevision": "ac93e0dda1f6d448cae19bbfab8c5e720a5e48bc",
+      "seed": 4085094485,
+      "recipeSha256": "39861ab8db014498cea77bc1c8b9abec58c06c51b1ded928c5198a37d96c8357",
+      "reviewed": true
+    }
   },
   {
     "id": "archive-buttercream",
@@ -1084,7 +1936,19 @@
       "Christmas",
       "Easter",
       "Everyday"
-    ]
+    ],
+    "image": "assets/recipes/generated/archive-buttercream.webp",
+    "imageType": "generated",
+    "imageAlt": "AI-generated food illustration: bowl of smooth pale ivory buttercream frosting, soft thick creamy swirls made with egg yolk and butter, no cake",
+    "imageWidth": 1024,
+    "imageHeight": 768,
+    "imageGeneration": {
+      "model": "SG161222/RealVisXL_V5.0",
+      "modelRevision": "ac93e0dda1f6d448cae19bbfab8c5e720a5e48bc",
+      "seed": 1937447720,
+      "recipeSha256": "eb56ac467de98d34e01e01af5339b40e6f1a3c42309819813a82aa2164d05dbe",
+      "reviewed": true
+    }
   },
   {
     "id": "archive-chocolate-potato-candy",
@@ -1111,7 +1975,19 @@
     "occasions": [
       "Christmas",
       "Everyday"
-    ]
+    ],
+    "image": "assets/recipes/generated/archive-chocolate-potato-candy.webp",
+    "imageType": "generated",
+    "imageAlt": "AI-generated food illustration: sliced spirals of potato sugar candy, pale white rolled candy surrounding thin peanut butter and dark chocolate swirls",
+    "imageWidth": 1024,
+    "imageHeight": 768,
+    "imageGeneration": {
+      "model": "SG161222/RealVisXL_V5.0",
+      "modelRevision": "ac93e0dda1f6d448cae19bbfab8c5e720a5e48bc",
+      "seed": 1348853533,
+      "recipeSha256": "424e85196ef88b7fc567a554f236f850d1d579020ba173c5f13982e2dc6368c1",
+      "reviewed": true
+    }
   },
   {
     "id": "archive-creamy-fudge",
@@ -1130,7 +2006,19 @@
     "occasions": [
       "Christmas",
       "Everyday"
-    ]
+    ],
+    "image": "assets/recipes/generated/archive-creamy-fudge.webp",
+    "imageType": "generated",
+    "imageAlt": "AI-generated food illustration: neat squares of rich dark chocolate marshmallow creme fudge with walnuts, firm dense creamy cut surfaces",
+    "imageWidth": 1024,
+    "imageHeight": 768,
+    "imageGeneration": {
+      "model": "SG161222/RealVisXL_V5.0",
+      "modelRevision": "ac93e0dda1f6d448cae19bbfab8c5e720a5e48bc",
+      "seed": 3800743612,
+      "recipeSha256": "2ff15df924855f429a04f48a5df9a18e0ec4921a855d41608703a02d54ac620a",
+      "reviewed": true
+    }
   },
   {
     "id": "archive-divine-divinity-fudge",
@@ -1161,7 +2049,19 @@
     "occasions": [
       "Christmas",
       "Everyday"
-    ]
+    ],
+    "image": "assets/recipes/generated/archive-divine-divinity-fudge.webp",
+    "imageType": "generated",
+    "imageAlt": "AI-generated food illustration: white fluffy divinity candies spoon-dropped in small mounds with pecan pieces, matte whipped sugar texture",
+    "imageWidth": 1024,
+    "imageHeight": 768,
+    "imageGeneration": {
+      "model": "SG161222/RealVisXL_V5.0",
+      "modelRevision": "ac93e0dda1f6d448cae19bbfab8c5e720a5e48bc",
+      "seed": 3589540948,
+      "recipeSha256": "9e7e09eeddc164c4e1c44e89b0848b9eb207a459809fd567ca746e573b60feee",
+      "reviewed": true
+    }
   },
   {
     "id": "archive-divinity-fudge",
@@ -1189,7 +2089,19 @@
     "occasions": [
       "Christmas",
       "Everyday"
-    ]
+    ],
+    "image": "assets/recipes/generated/archive-divinity-fudge.webp",
+    "imageType": "generated",
+    "imageAlt": "AI-generated food illustration: white divinity fudge candies spoon-dropped in soft peaked mounds with chopped walnut pieces, airy matte surfaces",
+    "imageWidth": 1024,
+    "imageHeight": 768,
+    "imageGeneration": {
+      "model": "SG161222/RealVisXL_V5.0",
+      "modelRevision": "ac93e0dda1f6d448cae19bbfab8c5e720a5e48bc",
+      "seed": 3120084453,
+      "recipeSha256": "c0b60154f0d66a6d210a35dd8064239afd6e956a56d87a0ccaa7a6c9d2e8260d",
+      "reviewed": true
+    }
   },
   {
     "id": "archive-honeycomb-candy",
@@ -1210,7 +2122,19 @@
     "occasions": [
       "Halloween",
       "Everyday"
-    ]
+    ],
+    "image": "assets/recipes/generated/archive-honeycomb-candy.webp",
+    "imageType": "generated",
+    "imageAlt": "AI-generated food illustration: broken golden honeycomb candy chunks, amber crisp exterior and very airy porous bubbly interior",
+    "imageWidth": 1024,
+    "imageHeight": 768,
+    "imageGeneration": {
+      "model": "SG161222/RealVisXL_V5.0",
+      "modelRevision": "ac93e0dda1f6d448cae19bbfab8c5e720a5e48bc",
+      "seed": 627662024,
+      "recipeSha256": "f07a89b3ffb2b522a9cbf38cb053a5854c1ac3a4cf6e5967d52eb1900eff282a",
+      "reviewed": true
+    }
   },
   {
     "id": "archive-pralines-greg-davis-adaptation",
@@ -1231,7 +2155,19 @@
     "occasions": [
       "Christmas",
       "Everyday"
-    ]
+    ],
+    "image": "assets/recipes/generated/archive-pralines-greg-davis-adaptation.webp",
+    "imageType": "generated",
+    "imageAlt": "AI-generated food illustration: small irregular pecan praline candies, chopped pecans embedded in creamy caramel brown sugar rounds",
+    "imageWidth": 1024,
+    "imageHeight": 768,
+    "imageGeneration": {
+      "model": "SG161222/RealVisXL_V5.0",
+      "modelRevision": "ac93e0dda1f6d448cae19bbfab8c5e720a5e48bc",
+      "seed": 1736030787,
+      "recipeSha256": "0f136316153293e2bf60a2a89809ebc289a2e78b08d7146c6acc1f28eff669f3",
+      "reviewed": true
+    }
   },
   {
     "id": "archive-rock-candy",
@@ -1253,7 +2189,19 @@
     "occasions": [
       "Halloween",
       "Everyday"
-    ]
+    ],
+    "image": "assets/recipes/generated/archive-rock-candy.webp",
+    "imageType": "generated",
+    "imageAlt": "AI-generated food illustration: wooden sticks coated with large amber sugar crystals, sticks standing in a jar, not loose crystals in a bowl",
+    "imageWidth": 1024,
+    "imageHeight": 768,
+    "imageGeneration": {
+      "model": "SG161222/RealVisXL_V5.0",
+      "modelRevision": "ac93e0dda1f6d448cae19bbfab8c5e720a5e48bc",
+      "seed": 1240767882,
+      "recipeSha256": "548205f814ae7673c4d0a3a534a028f00e0c15936f6b8d846ce5fe9a9736b582",
+      "reviewed": true
+    }
   },
   {
     "id": "archive-sea-foam-candy",
@@ -1300,7 +2248,19 @@
     "revisionStatus": "editorially-adapted",
     "occasions": [
       "Everyday"
-    ]
+    ],
+    "image": "assets/recipes/generated/archive-peanut-butter-cookies.webp",
+    "imageType": "generated",
+    "imageAlt": "AI-generated food illustration: round golden peanut butter cookies with distinct fork-pressed crisscross patterns, slightly cracked edges, no chocolate",
+    "imageWidth": 1024,
+    "imageHeight": 768,
+    "imageGeneration": {
+      "model": "SG161222/RealVisXL_V5.0",
+      "modelRevision": "ac93e0dda1f6d448cae19bbfab8c5e720a5e48bc",
+      "seed": 2023517225,
+      "recipeSha256": "9825dc9307cead4558fbd954a43c875d250c209042d6c53331532fd2f70a0c65",
+      "reviewed": true
+    }
   },
   {
     "id": "archive-apple-cranberry-popover-puff",
@@ -1355,7 +2315,19 @@
       "Christmas",
       "Easter",
       "Everyday"
-    ]
+    ],
+    "image": "assets/recipes/generated/archive-snow-white-buttercream-icing.webp",
+    "imageType": "generated",
+    "imageAlt": "AI-generated food illustration: bowl of bright snow-white stiff buttercream icing made with shortening and meringue powder, smooth clean whipped peaks",
+    "imageWidth": 1024,
+    "imageHeight": 768,
+    "imageGeneration": {
+      "model": "SG161222/RealVisXL_V5.0",
+      "modelRevision": "ac93e0dda1f6d448cae19bbfab8c5e720a5e48bc",
+      "seed": 854293065,
+      "recipeSha256": "57a2be8dfedf3a0336879b401606a1652847666c1d30aff72152aaa54bb69806",
+      "reviewed": true
+    }
   },
   {
     "id": "archive-anna-barbeque",
@@ -1383,7 +2355,19 @@
     ],
     "occasions": [
       "Summer cookout"
-    ]
+    ],
+    "image": "assets/recipes/generated/archive-anna-barbeque.webp",
+    "imageType": "generated",
+    "imageAlt": "AI-generated food illustration: soft sandwich bun filled with very thin sliced roast pork, chopped cabbage slaw and dill pickle slices, thin reddish brown sauce, not pulled pork",
+    "imageWidth": 1024,
+    "imageHeight": 768,
+    "imageGeneration": {
+      "model": "SG161222/RealVisXL_V5.0",
+      "modelRevision": "ac93e0dda1f6d448cae19bbfab8c5e720a5e48bc",
+      "seed": 4097118872,
+      "recipeSha256": "c3397914b8fb6137cf52bad5e1098335d903fd600202b18ed85abaccb68c9f91",
+      "reviewed": true
+    }
   },
   {
     "id": "archive-beef-pot-roast",
@@ -1409,7 +2393,19 @@
       "Thanksgiving",
       "Christmas",
       "Easter"
-    ]
+    ],
+    "image": "assets/recipes/generated/archive-beef-pot-roast.webp",
+    "imageType": "generated",
+    "imageAlt": "AI-generated food illustration: gray-brown shredded braised beef with potatoes and carrots in gravy, no pink center",
+    "imageWidth": 1024,
+    "imageHeight": 768,
+    "imageGeneration": {
+      "model": "SG161222/RealVisXL_V5.0",
+      "modelRevision": "ac93e0dda1f6d448cae19bbfab8c5e720a5e48bc",
+      "seed": 8308460,
+      "recipeSha256": "16b0ab8c3d281892b34981a6475060607d50d01546dfff51ab2017d82bab6864",
+      "reviewed": true
+    }
   },
   {
     "id": "archive-grilled-tilapia",
@@ -1439,7 +2435,19 @@
     ],
     "occasions": [
       "Summer cookout"
-    ]
+    ],
+    "image": "assets/recipes/generated/archive-grilled-tilapia.webp",
+    "imageType": "generated",
+    "imageAlt": "AI-generated food illustration: grilled white tilapia fillet over pale cashew yogurt sauce, topped with watercress, fine raw red beet strips and roasted cashews, tangerine segments",
+    "imageWidth": 1024,
+    "imageHeight": 768,
+    "imageGeneration": {
+      "model": "SG161222/RealVisXL_V5.0",
+      "modelRevision": "ac93e0dda1f6d448cae19bbfab8c5e720a5e48bc",
+      "seed": 2134545893,
+      "recipeSha256": "8c696b7b74f0e21006f183b8cf50b995639d4e33639003c5a6251ab865b4d885",
+      "reviewed": true
+    }
   },
   {
     "id": "archive-roast-turkey",
@@ -1472,7 +2480,19 @@
     "occasions": [
       "Thanksgiving",
       "Christmas"
-    ]
+    ],
+    "image": "assets/recipes/generated/archive-roast-turkey.webp",
+    "imageType": "generated",
+    "imageAlt": "AI-generated food illustration: golden brown whole roast turkey on a platter, crisp skin and neatly tucked wings, small bowl of brown giblet gravy alongside",
+    "imageWidth": 1024,
+    "imageHeight": 768,
+    "imageGeneration": {
+      "model": "SG161222/RealVisXL_V5.0",
+      "modelRevision": "ac93e0dda1f6d448cae19bbfab8c5e720a5e48bc",
+      "seed": 3486111748,
+      "recipeSha256": "4a593d5169766f2537ed7cdf76f1e35a11c100f8b6db8831ff7d57a05ecff4b2",
+      "reviewed": true
+    }
   },
   {
     "id": "archive-stuffed-green-peppers",
@@ -1496,7 +2516,19 @@
     ],
     "occasions": [
       "Weeknight dinner"
-    ]
+    ],
+    "image": "assets/recipes/generated/archive-stuffed-green-peppers.webp",
+    "imageType": "generated",
+    "imageAlt": "AI-generated food illustration: green bell pepper halves filled with ground turkey, tomato and rice, topped with melted yellow cheese, baked in a dish",
+    "imageWidth": 1024,
+    "imageHeight": 768,
+    "imageGeneration": {
+      "model": "SG161222/RealVisXL_V5.0",
+      "modelRevision": "ac93e0dda1f6d448cae19bbfab8c5e720a5e48bc",
+      "seed": 3006100507,
+      "recipeSha256": "086bf6345fac875336c554fec450419b3526b6554f5a45c4c307d9a7364bff8b",
+      "reviewed": true
+    }
   },
   {
     "id": "archive-barbecue-sauce",
@@ -1519,7 +2551,19 @@
     "occasions": [
       "Summer cookout",
       "Everyday"
-    ]
+    ],
+    "image": "assets/recipes/generated/archive-barbecue-sauce.webp",
+    "imageType": "generated",
+    "imageAlt": "AI-generated food illustration: small bowl of thick reddish brown homemade tomato barbecue sauce with fine onion pieces and a spoon, glossy surface",
+    "imageWidth": 1024,
+    "imageHeight": 768,
+    "imageGeneration": {
+      "model": "SG161222/RealVisXL_V5.0",
+      "modelRevision": "ac93e0dda1f6d448cae19bbfab8c5e720a5e48bc",
+      "seed": 2704313180,
+      "recipeSha256": "32754ac6e847f0f47e35dbb79dd6cd5e59b70857b89c3583fbda5af5924a73c1",
+      "reviewed": true
+    }
   },
   {
     "id": "archive-dilly-beans",
@@ -1547,7 +2591,19 @@
     "occasions": [
       "Summer cookout",
       "Everyday"
-    ]
+    ],
+    "image": "assets/recipes/generated/archive-dilly-beans.webp",
+    "imageType": "generated",
+    "imageAlt": "AI-generated food illustration: one open unlabeled jar of green beans in clear vinegar with dill inside, lid beside the jar, no plate of beans",
+    "imageWidth": 1024,
+    "imageHeight": 768,
+    "imageGeneration": {
+      "model": "SG161222/RealVisXL_V5.0",
+      "modelRevision": "ac93e0dda1f6d448cae19bbfab8c5e720a5e48bc",
+      "seed": 937511575,
+      "recipeSha256": "72a8a5ecdc6640fc2c8fac2263f71fe81e45da3be7bd5bee4588d278cd081977",
+      "reviewed": true
+    }
   },
   {
     "id": "archive-green-tomato-mince-meat",
@@ -1571,7 +2627,19 @@
       "Thanksgiving",
       "Christmas",
       "Everyday"
-    ]
+    ],
+    "image": "assets/recipes/generated/archive-green-tomato-mince-meat.webp",
+    "imageType": "generated",
+    "imageAlt": "AI-generated food illustration: thick cooked green tomato apple mincemeat filling with raisins and warm spices, chunky brown fruit mixture in a bowl, not meat pie",
+    "imageWidth": 1024,
+    "imageHeight": 768,
+    "imageGeneration": {
+      "model": "SG161222/RealVisXL_V5.0",
+      "modelRevision": "ac93e0dda1f6d448cae19bbfab8c5e720a5e48bc",
+      "seed": 3823015136,
+      "recipeSha256": "41873428acfaa4c325b80ca60d17ee5d1295605c89ff5feed8b05f890b718e7d",
+      "reviewed": true
+    }
   },
   {
     "id": "archive-smoked-chili-sauce",
@@ -1593,7 +2661,19 @@
     ],
     "occasions": [
       "Everyday"
-    ]
+    ],
+    "image": "assets/recipes/generated/archive-smoked-chili-sauce.webp",
+    "imageType": "generated",
+    "imageAlt": "AI-generated food illustration: small bowl of smooth smoky red chipotle tomato sauce with very fine onion pieces, thick pourable consistency",
+    "imageWidth": 1024,
+    "imageHeight": 768,
+    "imageGeneration": {
+      "model": "SG161222/RealVisXL_V5.0",
+      "modelRevision": "ac93e0dda1f6d448cae19bbfab8c5e720a5e48bc",
+      "seed": 1836873763,
+      "recipeSha256": "b9353cdf055bdf094e0c8bce7aa563491b3b141fb6c86fd793c492056f726c50",
+      "reviewed": true
+    }
   },
   {
     "id": "archive-aunt-myrts-green-peppers-green-tomato-relish",
@@ -1620,7 +2700,19 @@
     "occasions": [
       "Summer cookout",
       "Everyday"
-    ]
+    ],
+    "image": "assets/recipes/generated/archive-aunt-myrts-green-peppers-green-tomato-relish.webp",
+    "imageType": "generated",
+    "imageAlt": "AI-generated food illustration: whole green bell peppers stuffed with finely chopped green tomato, cabbage and onion relish, pepper tops set alongside, shallow serving bowl",
+    "imageWidth": 1024,
+    "imageHeight": 768,
+    "imageGeneration": {
+      "model": "SG161222/RealVisXL_V5.0",
+      "modelRevision": "ac93e0dda1f6d448cae19bbfab8c5e720a5e48bc",
+      "seed": 1445827323,
+      "recipeSha256": "5610e86d7c7706114c04f65eee93b7bc0bb5e09b10f8d1e31c83196add53e23b",
+      "reviewed": true
+    }
   },
   {
     "id": "archive-sweet-cornbread-stuffing",
@@ -1648,7 +2740,19 @@
     "occasions": [
       "Thanksgiving",
       "Christmas"
-    ]
+    ],
+    "image": "assets/recipes/generated/archive-sweet-cornbread-stuffing.webp",
+    "imageType": "generated",
+    "imageAlt": "AI-generated food illustration: baked golden sweet cornbread stuffing with green onion, celery and tiny jalapeno pieces, moist coarse crumbs and browned top",
+    "imageWidth": 1024,
+    "imageHeight": 768,
+    "imageGeneration": {
+      "model": "SG161222/RealVisXL_V5.0",
+      "modelRevision": "ac93e0dda1f6d448cae19bbfab8c5e720a5e48bc",
+      "seed": 2109356668,
+      "recipeSha256": "7bb5735f57b709abdfdb62c44e3e5cdd20a73b7dc83a82db0e93dc40104124de",
+      "reviewed": true
+    }
   },
   {
     "id": "archive-whipped-sweet-potatoes-and-bananas-with-honey",
