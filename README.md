@@ -2,14 +2,14 @@
 
 recipes and stories from our family kitchens.
 
-Recipe bylines identify individual contributors; recipe titles omit possessive contributor names. Copyright notices credit the contributor. The existing repository and Pages URL are preserved for continuity.
+Recipe bylines identify individual contributors; recipe titles omit possessive contributor names. Copyright notices credit the contributor. The repository and Pages path are now `around-our-table`. Local project files remain in `~/Projects/davis-family-cookbook` so the archived intake paths stay valid.
 
-Public family cookbook: https://thescoobmeisterm.github.io/davis-family-cookbook/
+Public family cookbook: https://thescoobmeisterm.github.io/around-our-table/
 
 ## Work locally
 
 `npm ci` → `npx playwright install chromium` → `npm run build` → `npm test`.
-For a preview run `node scripts/serve.mjs`, then open http://127.0.0.1:4173/davis-family-cookbook/.
+For a preview run `node scripts/serve.mjs`, then open http://127.0.0.1:4173/around-our-table/.
 
 The static site is in `site/`. Only explicitly allowed site files enter `dist/`; notes, tests and source documentation are not published. Main-branch updates publish through GitHub Actions after browser tests pass.
 
