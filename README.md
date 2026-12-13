@@ -37,6 +37,12 @@ Generated recipe images display the exact owner-approved caption: **image cooked
 
 The form requests an actual finished-dish photo, photographer credit, treatment disclosure and publication permission. It warns that attachments are public and location metadata should be removed before upload. After review, publish a metadata-stripped derivative, set `imageType: photo` (and `imageTreatment: AI filter` only when appropriate), remove stale `imageGeneration` data, and retain the photographer’s credit. The generated caption then disappears automatically. The upload control is omitted from printed copies; the image’s AI disclosure remains.
 
+## Printing from the Home Screen app
+
+In a saved Home Screen app, **Print recipe** offers **Open printable PDF** rather than relying on `window.print()`, which can silently do nothing in iOS standalone mode. Open the PDF, then use **Share → Print** in its viewer or Safari; it can also be saved. Regular browser printing is unchanged.
+
+The build generates a PDF for every recipe using the same full recipe/print view. Install the build browser first with `npx playwright install chromium` after `npm ci`. PDFs are generated into `dist/assets/print/` and deployed with Pages, not checked into source. Browser tests simulate standalone mode; the physical iOS share/print sheet remains device verification.
+
 ## App and bookmark icons
 
 The open-cookbook icon uses the site’s sage green, warm cream and terracotta palette. The editable master is `site/assets/icons/cookbook.svg`; `node scripts/generate-icons.mjs` regenerates favicon, opaque 180px iOS touch icon, 192/512px app icons and a separately padded maskable icon. Regeneration requires the existing Playwright Chromium installation and Python/Pillow.
