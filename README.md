@@ -1,4 +1,8 @@
-# Davis Family Cookbook
+# Around Our Table
+
+recipes and stories from our family kitchens.
+
+Recipe bylines identify individual contributors; recipe titles omit possessive contributor names. Copyright notices credit the contributor. The existing repository and Pages URL are preserved for continuity.
 
 Public family cookbook: https://thescoobmeisterm.github.io/davis-family-cookbook/
 
